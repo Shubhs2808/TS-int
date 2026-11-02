@@ -900,80 +900,12 @@ liveboard:
       dynamic_name: donut
     viz_guid: 5d3dc8af-1686-47bd-af0a-de34c77949d8
   - id: Viz_18
-    answer:
-      name: Event Timestamp
-      tables:
-      - id: timestamp model
-        name: timestamp model
-        fqn: cffaf8e3-9be4-4fa7-9372-76a7ebc59d8f
-      search_query: "[Event Timestamp] [Event Timestamp].detailed"
-      answer_columns:
-      - name: Event Timestamp
-      table:
-        table_columns:
-        - column_id: Event Timestamp
-          show_headline: false
-        ordered_column_ids:
-        - Event Timestamp
-        client_state: ""
-      chart:
-        type: KPI
-        chart_columns:
-        - column_id: Event Timestamp
-        axis_configs:
-        - "y":
-          - Event Timestamp
-        client_state: ""
-      display_mode: TABLE_MODE
-    viz_guid: fe1de990-c77d-40cb-9030-2b0e848bcab3
-  - id: Viz_19
-    answer:
-      name: Copy of donut
-      tables:
-      - id: case_study_worksheet_new
-        name: case_study_worksheet_new
-        fqn: 0049ec0f-32f1-4b73-8e4f-a94653388273
-      search_query: "[revenue] [Product]"
-      answer_columns:
-      - name: Product
-      - name: Total revenue
-      table:
-        table_columns:
-        - column_id: Product
-          show_headline: false
-        - column_id: Total revenue
-          show_headline: false
-        ordered_column_ids:
-        - Product
-        - Total revenue
-        client_state: ""
-        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
-      chart:
-        type: MUZE_STUDIO
-        chart_columns:
-        - column_id: Product
-        - column_id: Total revenue
-        client_state: ""
-        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {\"pivotSummariesState\": {}},\"kpiDisplayProperties\": {\"showChange\": true,\"showChangeAs\": \"PERCENT\",\"changeInterpretation\": \"UPWARD_IS_GOOD\"}},\"columnProperties\": [{\"columnId\": \"Product\",\"columnProperty\": {\"kpiColumnProperties\": {\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"Total revenue\",\"columnProperty\": {\"kpiColumnProperties\": {\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"dfbce273-bc18-4eb9-a237-d1d7910fa99e\",\"columnProperty\": {\"kpiColumnProperties\": {\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"be5a3470-7783-4749-8b5a-d02eb6d0c2cf\",\"columnProperty\": {\"kpiColumnProperties\": {\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}}],\"axisProperties\": [{\"id\": \"a62fd979-e8af-4f5b-ab4b-a8d8bbe4f953\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total revenue\"],\"isOpposite\": false}},{\"id\": \"aaaf6efc-5883-4b8c-a18b-ecf46fea7fa3\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Product\"]}}],\"systemSeriesColors\": [{\"serieName\": \"Total revenue\",\"color\": \"#2E75F0\"}]}"
-        custom_chart_config:
-        - key: basic
-          dimensions:
-          - key: fields
-            columns:
-            - Product
-            - Total revenue
-            mode: COLUMN_DRIVEN
-        custom_visual_props: "{\"clientState\":\"{\\\"version\\\":1,\\\"playground\\\":{\\\"version\\\":\\\"v1\\\",\\\"code\\\":{\\\"jsCodeBase64\\\":\\\"LyoqCiAqIEF2YWlsYWJsZSBDb2x1bW5zOgogKiAiaXRlbSB0eXBlIgogKiAiVG90YWwgc2FsZXMiCiAqICJNZWFzdXJlIG5hbWVzIiAvLyBJZiAnbWVhc3VyZVZhbHVlcycgaXMgZW5hYmxlZC4KICogIk1lYXN1cmUgdmFsdWVzIiAvLyBJZiAnbWVhc3VyZVZhbHVlcycgaXMgZW5hYmxlZC4KICogLS0tIEVORCAtLS0gCiAqLwoKY29uc3QgeyBtdXplLCBnZXREYXRhRnJvbVNlYXJjaFF1ZXJ5IH0gPSB2aXo7CmZ1bmN0aW9uIGdldExvY2FsaXplZFRpdGxlKCkgewogIGNvbnN0IHRpdGxlcyA9IHsKICAgICdlbi1VUyc6ICdTYWxlcyBieSBJdGVtIFR5cGUnLAogICAgJ2VuLUdCJzogJ1NhbGVzIGJ5IEl0ZW0gVHlwZScsCiAgICAnZnItRlInOiAnVmVudGVzIHBhciB0eXBlIGRcJ2FydGljbGUnLAogICAgJ2RlLURFJzogJ1Vtc2F0eiBuYWNoIEFydGlrZWx0eXAnLAogICAgJ2VzLUVTJzogJ1ZlbnRhcyBwb3IgdGlwbyBkZSBhcnTDrWN1bG8nLAogICAgJ2phLUpQJzogJ+WVhuWTgeOCv+OCpOODl+WIpeWjsuS4iicsCiAgICAnemgtQ04nOiAn5oyJ5ZWG5ZOB57G75Z6L5YiS5YiG55qE6ZSA5ZSu6aKdJywKICAgICdwdC1CUic6ICdWZW5kYXMgcG9yIHRpcG8gZGUgaXRlbScKICB9OwoKICAgbGV0IGxvY2FsZSA9IG51bGw7CiAgdHJ5IHsKICAgIGxvY2FsZSA9IHZpej8uY29udGV4dD8udXNlcj8ubG9jYWxlIHx8IG51bGw7CiAgfSBjYXRjaCAoZSkgewogICAgLy8gdml6IG5vdCBhdmFpbGFibGUgKHN0YW5kYWxvbmUgbW9kZSkKICB9CiAgICAKICAvLyAyLiBGYWxsIGJhY2sgdG8gYnJvd3NlciBsb2NhbGUKICBpZiAoIWxvY2FsZSkgewogICAgbG9jYWxlID0gd2luZG93LmFwcF9sb2NhbGUgfHwgJ2VuLVVTJzsKICB9CmNvbnNvbGUubG9nKG5hdmlnYXRvci5sYW5ndWFnZSkKICAvLyAzLiBFeGFjdCBtYXRjaCBmaXJzdAogIGlmICh0aXRsZXNbbG9jYWxlXSkgcmV0dXJuIHRpdGxlc1tsb2NhbGVdOwoKICAvLyA0LiBUcnkgbGFuZ3VhZ2UgcHJlZml4IG1hdGNoIChlLmcuICdmcicgbWF0Y2hlcyAnZnItRlInKQogIGNvbnN0IGxhbmdQcmVmaXggPSBsb2NhbGUuc3BsaXQoJy0nKVswXTsKICBjb25zdCBwcmVmaXhNYXRjaCA9IE9iamVjdC5rZXlzKHRpdGxlcykuZmluZCgKICAgIGtleSA9PiBrZXkuc3RhcnRzV2l0aChsYW5nUHJlZml4KQogICk7CiAgaWYgKHByZWZpeE1hdGNoKSByZXR1cm4gdGl0bGVzW3ByZWZpeE1hdGNoXTsKCiAgLy8gNS4gRmluYWwgZmFsbGJhY2sKICByZXR1cm4gdGl0bGVzWydlbi1VUyddOwp9Cgpjb25zdCBBTkdMRV9GSUVMRCA9ICJUb3RhbCByZXZlbnVlIjsKY29uc3QgQ09MT1JfRklFTEQgPSAiUHJvZHVjdCI7Cgpjb25zdCBkYXRhID0gZ2V0RGF0YUZyb21TZWFyY2hRdWVyeSgpOwoKLy8g4pSA4pSAIEV4dHJhY3QgcmF3IGRhdGEgZm9yIHRvdGFsIOKUgOKUgApjb25zdCByYXcgPSBkYXRhLmdldERhdGEgPyBkYXRhLmdldERhdGEoKSA6IGRhdGE7CmNvbnN0IHJvd3MgPSByYXcuZGF0YSB8fCBbXTsKY29uc3Qgc2NoZW1hID0gcmF3LnNjaGVtYSB8fCBbXTsKCmNvbnN0IGNvbEluZGV4ID0gc2NoZW1hLmZpbmRJbmRleChjb2wgPT4gY29sLm5hbWUgPT09IEFOR0xFX0ZJRUxEKTsKCmNvbnN0IHRvdGFsID0gcm93cy5yZWR1Y2UoKHN1bSwgcm93KSA9PiB7CiAgY29uc3QgdmFsID0gQXJyYXkuaXNBcnJheShyb3cpCiAgICA/IHJvd1tjb2xJbmRleF0KICAgIDogcm93W0FOR0xFX0ZJRUxEXTsKCiAgcmV0dXJuIHN1bSArIChOdW1iZXIodmFsKSB8fCAwKTsKfSwgMCk7CgovLyDilIDilIAgU0lOR0xFIERPTlVUIOKUgOKUgAptdXplLmNhbnZhcygpCiAgLmRhdGEoZGF0YSkKCiAgLy8g4p2MIFJFTU9WRSByb3dzL2NvbHVtbnMg4oaSIHByZXZlbnRzIG11bHRpcGxlIGNoYXJ0cwoKICAubGF5ZXJzKFsKICAgIHsKICAgICAgbWFyazogImFyYyIsCiAgICAgIGVuY29kaW5nOiB7CiAgICAgICAgYW5nbGU6IHsgZmllbGQ6IEFOR0xFX0ZJRUxEIH0sCiAgICAgICAgY29sb3I6IHsgZmllbGQ6IENPTE9SX0ZJRUxEIH0sCiAgICAgICAgcmFkaXVzOiB7CiAgICAgICAgICByYW5nZTogKHIpID0+IFtyWzBdICsgODAsIHJbMV1dCiAgICAgICAgfSwKICAgICAgICB0ZXh0OiB7CiAgICAgICAgICBmaWVsZDogQU5HTEVfRklFTEQsCiAgICAgICAgICBmb3JtYXR0ZXI6IChkKSA9PiB7CiAgICAgICAgICAgIGNvbnN0IHBjdCA9IHRvdGFsCiAgICAgICAgICAgICAgPyAoKGQucmF3VmFsdWUgLyB0b3RhbCkgKiAxMDApLnRvRml4ZWQoMSkKICAgICAgICAgICAgICA6IDA7CiAgICAgICAgICAgIHJldHVybiBgJHtwY3R9JWA7CiAgICAgICAgICB9CiAgICAgICAgfQogICAgICB9CiAgICB9LAoKICAgIC8vIENlbnRlciBsYWJlbAogICAgewogICAgICBtYXJrOiAidGV4dCIsCiAgICAgIGVuY29kaW5nOiB7CiAgICAgICAgdGV4dDogeyB2YWx1ZTogKCkgPT4gIlRvdGFsIiB9CiAgICAgIH0sCiAgICAgIGVuY29kaW5nVHJhbnNmb3JtOiAocG9pbnRzLCBsYXllcikgPT4gewogICAgICAgIGNvbnN0IHsgd2lkdGgsIGhlaWdodCB9ID0gbGF5ZXIubWVhc3VyZW1lbnQoKTsKICAgICAgICBwb2ludHMuZm9yRWFjaChwID0+IHsKICAgICAgICAgIHAudXBkYXRlLnggPSB3aWR0aCAvIDI7CiAgICAgICAgICBwLnVwZGF0ZS55ID0gaGVpZ2h0IC8gMiAtIDEwOwogICAgICAgICAgcC5zdHlsZSA9IHsKICAgICAgICAgICAgInRleHQtYW5jaG9yIjogIm1pZGRsZSIsCiAgICAgICAgICAgICJmb250LXNpemUiOiAiMTRweCIsCiAgICAgICAgICAgIGZpbGw6ICIjNzc3IgogICAgICAgICAgfTsKICAgICAgICB9KTsKICAgICAgICByZXR1cm4gcG9pbnRzOwogICAgICB9CiAgICB9LAoKICAgIC8vIFRvdGFsIHZhbHVlCiAgICB7CiAgICAgIG1hcms6ICJ0ZXh0IiwKICAgICAgZW5jb2Rpbmc6IHsKICAgICAgICB0ZXh0OiB7CiAgICAgICAgICB2YWx1ZTogKCkgPT4gewogICAgICAgICAgICBpZiAodG90YWwgPj0gMTAwMDAwMCkKICAgICAgICAgICAgICByZXR1cm4gYCR7KHRvdGFsIC8gMTAwMDAwMCkudG9GaXhlZCgxKX1NYDsKICAgICAgICAgICAgaWYgKHRvdGFsID49IDEwMDApCiAgICAgICAgICAgICAgcmV0dXJuIGAkeyh0b3RhbCAvIDEwMDApLnRvRml4ZWQoMSl9S2A7CiAgICAgICAgICAgIHJldHVybiBgJHt0b3RhbC50b0ZpeGVkKDApfWA7CiAgICAgICAgICB9CiAgICAgICAgfQogICAgICB9LAogICAgICBlbmNvZGluZ1RyYW5zZm9ybTogKHBvaW50cywgbGF5ZXIpID0+IHsKICAgICAgICBjb25zdCB7IHdpZHRoLCBoZWlnaHQgfSA9IGxheWVyLm1lYXN1cmVtZW50KCk7CiAgICAgICAgcG9pbnRzLmZvckVhY2gocCA9PiB7CiAgICAgICAgICBwLnVwZGF0ZS54ID0gd2lkdGggLyAyOwogICAgICAgICAgcC51cGRhdGUueSA9IGhlaWdodCAvIDIgKyAxODsKICAgICAgICAgIHAuc3R5bGUgPSB7CiAgICAgICAgICAgICJ0ZXh0LWFuY2hvciI6ICJtaWRkbGUiLAogICAgICAgICAgICAiZm9udC1zaXplIjogIjI0cHgiLAogICAgICAgICAgICAiZm9udC13ZWlnaHQiOiAiYm9sZCIsCiAgICAgICAgICAgIGZpbGw6ICIjY2MwMDAwIgogICAgICAgICAgfTsKICAgICAgICB9KTsKICAgICAgICByZXR1cm4gcG9pbnRzOwogICAgICB9CiAgICB9CiAgXSkKCiAgLmNvbmZpZyh7CiAgICBsZWdlbmQ6IHsKICAgICAgc2hvdzogdHJ1ZSwKICAgICAgcG9zaXRpb246ICJyaWdodCIKICAgIH0KICB9KQoKICAudGl0bGUoZ2V0TG9jYWxpemVkVGl0bGUoKSwgeyBhbGlnbjogImNlbnRlciIgfSkKICAud2lkdGgoNjIwKQogIC5oZWlnaHQoNDgwKQogIC5tb3VudCgiI2NoYXJ0Iik7Cgp2aXouZXZlbnRzLmVtaXRSZW5kZXJDb21wbGV0ZWRFdmVudCgpOw\\u003d\\u003d\\\",\\\"cssCodeBase64\\\":\\\"aHRtbCwgYm9keSB7CiAgbWFyZ2luOiAwOwogIHBhZGRpbmc6IDA7CiAgd2lkdGg6IDEwMHZ3OwogIGhlaWdodDogMTAwdmg7CiAgb3ZlcmZsb3c6IGhpZGRlbjsKfQoKI2NoYXJ0IHsKICB3aWR0aDogMTAwJTsKICBoZWlnaHQ6IDEwMCU7Cn0\\u003d\\\",\\\"htmlCodeBase64\\\":\\\"PGRpdiBpZD0iY2hhcnQiPjwvZGl2Pg\\u003d\\u003d\\\"},\\\"splitSizes\\\":[55,45],\\\"editorConsoleSplitSizes\\\":[99,1]}}\",\"axisVisualProps\":{},\"columnVisualProps\":{},\"dataLabelVisualProps\":{},\"tooltipVisualProps\":{},\"legendVisualProps\":{},\"displayVisualProps\":{}}"
-      display_mode: CHART_MODE
-      dynamic_name: Copy of donut
-    viz_guid: d96aa461-9e4f-4d05-871f-6729978d246b
-  - id: Viz_20
     viz_guid: e6bf6e59-c56e-4b6b-bd2e-fcc85d3bfe8c
     ai_tile:
       target_agent: insight_code_runner
       analysis_code: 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
       template_id: text_long_form
-  - id: Viz_21
+  - id: Viz_19
     answer:
       name: Total sales by Monthly date
       tables:
@@ -1009,7 +941,7 @@ liveboard:
         client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"chartSpecific\": {\"pivotSummariesState\": {}}},\"columnProperties\": [{\"columnId\": \"Total sales\",\"columnProperty\": {\"kpiColumnProperties\": {\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"Measure names\",\"columnProperty\": {\"kpiColumnProperties\": {\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"Measure values\",\"columnProperty\": {\"kpiColumnProperties\": {\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"Month(date)\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"324b07b5-8d1c-42ff-ab76-0e808b53709a\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total sales\"],\"isOpposite\": false}},{\"id\": \"8ba2b682-75fb-4bfc-8467-48ef57eb27e1\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Month(date)\"]}}],\"systemSeriesColors\": [{\"serieName\": \"Total sales\",\"color\": \"#2E75F0\"}]}"
       display_mode: CHART_MODE
     viz_guid: 09643774-eb76-4cf5-94d6-d87325f0a44f
-  - id: Viz_22
+  - id: Viz_20
     answer:
       name: "Total Net Sales, Total Profit Amount, Total Profit Margin, Total Quantity Sold by Sub Category"
       tables:
@@ -1074,50 +1006,6 @@ liveboard:
             mode: AXIS_DRIVEN
       display_mode: TABLE_MODE
     viz_guid: e9096f5b-2560-4267-9aee-697fabc70c33
-  - id: Viz_23
-    answer:
-      name: setsharing
-      tables:
-      - id: Copy of case_study_worksheet
-        name: Copy of case_study_worksheet
-        fqn: 47350e79-4795-4c9b-a904-1e89bdf1d358
-      search_query: "[Product] [Sales] [test]"
-      answer_columns:
-      - name: Product
-      - name: Total Sales
-      - name: test
-      table:
-        table_columns:
-        - column_id: Product
-          show_headline: false
-        - column_id: Total Sales
-          show_headline: false
-        - column_id: test
-          show_headline: false
-        ordered_column_ids:
-        - Product
-        - test
-        - Total Sales
-        client_state: ""
-        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
-      chart:
-        type: STACKED_COLUMN
-        chart_columns:
-        - column_id: Product
-        - column_id: Total Sales
-        - column_id: test
-        axis_configs:
-        - x:
-          - test
-          "y":
-          - Total Sales
-          color:
-          - Product
-        client_state: ""
-        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {\"pivotSummariesState\": {}}},\"columnProperties\": [{\"columnId\": \"Product\",\"columnProperty\": {}},{\"columnId\": \"Total Sales\",\"columnProperty\": {}},{\"columnId\": \"Measure names\",\"columnProperty\": {}},{\"columnId\": \"Measure values\",\"columnProperty\": {}},{\"columnId\": \"test\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"b41e4b0b-57e7-4fe2-9731-e2ef20310644\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total Sales\"],\"isOpposite\": false}},{\"id\": \"9b7fc368-e915-40a4-a296-ada95492f868\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"test\"]}}],\"systemSeriesColors\": [{\"serieName\": \"Total Sales\",\"color\": \"#2E75F0\"},{\"serieName\": \"cheese\",\"color\": \"#06BF7F\"},{\"serieName\": \"cookies\",\"color\": \"#FCC838\"},{\"serieName\": \"eggs\",\"color\": \"#48D1E0\"},{\"serieName\": \"plates\",\"color\": \"#71A1F4\"},{\"serieName\": \"soap\",\"color\": \"#2E75F0\"}]}"
-        custom_visual_props: "{\"chartSettingsVersion\":\"1\"}"
-      display_mode: CHART_MODE
-    viz_guid: 43f326e0-c29f-4120-871c-4ee581e6e615
   groups:
   - id: Group_1
     name: Overview
@@ -1164,7 +1052,7 @@ liveboard:
     - name: "<img style=\"width: 40px; height: 30px;\" alt=\"Category Market Overview\" src=\"https://w7.pngwing.com/pngs/866/721/png-transparent-magnifying-glass-market-analysis-market-research-company-analytic-text-service-logo.png\"> <span style=\"color:#FF0000\">Overview</span>"
       description: ""
       tiles:
-      - visualization_id: Viz_20
+      - visualization_id: Viz_18
         x: 0
         "y": 0
         height: 5
@@ -1214,7 +1102,7 @@ liveboard:
         "y": 18
         height: 7
         width: 12
-      - visualization_id: Viz_21
+      - visualization_id: Viz_19
         x: 6
         "y": 33
         height: 4
@@ -1293,22 +1181,11 @@ liveboard:
         "y": 13
         height: 8
         width: 6
-      - visualization_id: Viz_18
-        x: 0
-        "y": 21
-        height: 8
-        width: 12
-      - visualization_id: Viz_19
-        x: 0
-        "y": 29
-        height: 8
-        width: 6
-      - visualization_id: Viz_22
+      - visualization_id: Viz_20
         x: 0
         "y": 37
         height: 8
         width: 12
-      - visualization_id: Viz_23
       id: bc1367ad-377d-47da-b750-7adb50105cf3
   ordered_chips:
   - name: (Sample) Retail - Apparel::date
