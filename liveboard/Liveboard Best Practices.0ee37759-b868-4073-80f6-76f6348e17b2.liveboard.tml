@@ -5,134 +5,6 @@ liveboard:
   visualizations:
   - id: Viz_1
     answer:
-      name: kpi chart for @measure name
-      description: This is KPI chartbsskfslhf sfsf'a sf sfjsfsfsfsfsbfsbf
-      tables:
-      - id: (Sample) Retail - Apparel
-        name: (Sample) Retail - Apparel
-        fqn: cd252e5c-b552-49a8-821d-3eadaa049cca
-      formulas:
-      - id: formula_measure
-        name: measure
-        expr: "if ( [measure name] = 'sales' ) then [sales] else [quantity purchased] "
-        was_auto_generated: false
-      search_query: "[date].monthly [formula_measure]"
-      answer_columns:
-      - name: Month(date)
-      - name: Total measure
-      table:
-        table_columns:
-        - column_id: Month(date)
-          show_headline: false
-        - column_id: Total measure
-          show_headline: false
-        ordered_column_ids:
-        - Month(date)
-        - Total measure
-        client_state: ""
-        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
-      chart:
-        type: KPI
-        chart_columns:
-        - column_id: Month(date)
-        - column_id: Total measure
-        axis_configs:
-        - x:
-          - Month(date)
-          "y":
-          - Total measure
-        client_state: ""
-        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {\"pivotSummariesState\": {}},\"kpiDisplayProperties\": {\"showDateLabel\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true,\"showChange\": true,\"showChangeAs\": \"PERCENT\",\"changeInterpretation\": \"UPWARD_IS_GOOD\"}},\"columnProperties\": [{\"columnId\": \"Month(date)\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"abbreviatedPreviousDate\": \"\",\"showSparkline\": true,\"showComparisonDate\": true}}},{\"columnId\": \"Measure names\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"abbreviatedPreviousDate\": \"\",\"showSparkline\": true,\"showComparisonDate\": true}}},{\"columnId\": \"Measure values\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"abbreviatedPreviousDate\": \"\",\"showSparkline\": true,\"showComparisonDate\": true}}},{\"columnId\": \"Total measure\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"abbreviatedPreviousDate\": \"\",\"showSparkline\": true,\"showComparisonDate\": true}}}],\"axisProperties\": [{\"id\": \"9bd415d2-f7c8-49ba-8976-c80e82d316c4\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total measure\"],\"name\": \"quantity purchased\",\"isOpposite\": false,\"dynamicTitle\": \"[${PARAMETER:measure name}]\"}},{\"id\": \"7c294916-d0af-4d83-ab77-07f86577f995\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Month(date)\"]}}],\"systemSeriesColors\": [{\"serieName\": \"Total measure\",\"color\": \"#2E75F0\"}]}"
-      display_mode: CHART_MODE
-      parameters:
-      - id: b46e2db9-272f-4fc6-b95d-abcd67018cb0
-        name: measure name
-        data_type: CHAR
-        default_value: sales
-        list_config:
-          list_choice:
-          - value: sales
-          - value: quantity purchased
-        description: ""
-      dynamic_name: "kpi chart for [${PARAMETER:measure name}]"
-      dynamic_description: This is KPI chartbsskfslhf sfsf'a sf sfjsfsfsfsfsbfsbf
-    viz_guid: e593f41f-41ac-403a-9c76-f938c15a9a75
-  - id: Viz_2
-    answer:
-      name: Total sales by Monthly date
-      tables:
-      - id: (Sample) Retail - Apparel
-        name: (Sample) Retail - Apparel
-        fqn: cd252e5c-b552-49a8-821d-3eadaa049cca
-      search_query: "[sales] [date].monthly"
-      answer_columns:
-      - name: Month(date)
-      - name: Total sales
-      table:
-        table_columns:
-        - column_id: Month(date)
-          show_headline: false
-        - column_id: Total sales
-          show_headline: false
-        ordered_column_ids:
-        - Month(date)
-        - Total sales
-        client_state: ""
-        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
-      chart:
-        type: KPI
-        chart_columns:
-        - column_id: Month(date)
-        - column_id: Total sales
-        axis_configs:
-        - x:
-          - Month(date)
-          "y":
-          - Total sales
-        client_state: ""
-        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {\"pivotSummariesState\": {}}},\"columnProperties\": [{\"columnId\": \"Month(date)\",\"columnProperty\": {}},{\"columnId\": \"Total sales\",\"columnProperty\": {}},{\"columnId\": \"Measure names\",\"columnProperty\": {}},{\"columnId\": \"Measure values\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"5630b396-dd1c-440c-bed4-1a5d66df5d60\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total sales\"],\"isOpposite\": false}},{\"id\": \"5e9aecb9-41a8-4d18-89ab-8100593efed6\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Month(date)\"]}}],\"systemSeriesColors\": [{\"serieName\": \"Total sales\",\"color\": \"#2E75F0\"}]}"
-      display_mode: CHART_MODE
-      dynamic_name: Total sales by Monthly date
-    viz_guid: c3d07fa6-c29e-414a-a066-816e1ee59bf1
-  - id: Viz_3
-    answer:
-      name: Total quantity purchased by Monthly date
-      tables:
-      - id: (Sample) Retail - Apparel
-        name: (Sample) Retail - Apparel
-        fqn: cd252e5c-b552-49a8-821d-3eadaa049cca
-      search_query: "[date].monthly [quantity purchased]"
-      answer_columns:
-      - name: Month(date)
-      - name: Total quantity purchased
-      table:
-        table_columns:
-        - column_id: Month(date)
-          show_headline: false
-        - column_id: Total quantity purchased
-          show_headline: false
-        ordered_column_ids:
-        - Month(date)
-        - Total quantity purchased
-        client_state: ""
-        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
-      chart:
-        type: KPI
-        chart_columns:
-        - column_id: Month(date)
-        - column_id: Total quantity purchased
-        axis_configs:
-        - x:
-          - Month(date)
-          "y":
-          - Total quantity purchased
-        client_state: ""
-        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {\"pivotSummariesState\": {}}},\"columnProperties\": [{\"columnId\": \"Month(date)\",\"columnProperty\": {}},{\"columnId\": \"Measure names\",\"columnProperty\": {}},{\"columnId\": \"Measure values\",\"columnProperty\": {}},{\"columnId\": \"Total quantity purchased\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"0159ff82-4960-44b9-a6f8-92f89f075e15\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total quantity purchased\"],\"isOpposite\": false}},{\"id\": \"0b7f3f96-5ebe-4781-bbf8-b52db3134a04\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Month(date)\"]}}],\"systemSeriesColors\": [{\"serieName\": \"Total quantity purchased\",\"color\": \"#2E75F0\"}]}"
-      display_mode: CHART_MODE
-      dynamic_name: Total quantity purchased by Monthly date
-    viz_guid: b78ca75a-145f-4655-a724-443e1b798de3
-  - id: Viz_4
-    answer:
       name: "Total quantity purchased by city, county, latitude, longitude, product"
       tables:
       - id: (Sample) Retail - Apparel
@@ -243,289 +115,56 @@ liveboard:
     - action_name: trial
       context: NONE
       enabled: false
-  - id: Viz_5
+  - id: Viz_2
     answer:
-      name: Total sales by region
+      name: clickable link
       tables:
       - id: (Sample) Retail - Apparel
         name: (Sample) Retail - Apparel
         fqn: cd252e5c-b552-49a8-821d-3eadaa049cca
-      search_query: "top 5 [sales] by [region]"
+      formulas:
+      - id: formula_test
+        name: test
+        expr: "concat ( \"{caption}\" , [item type] , \"{/caption}\" , \"https://www.google.com/search?q=\" , [item type] )"
+        was_auto_generated: false
+      search_query: "[item type] [product] [formula_test]"
       answer_columns:
-      - name: Total sales
-      - name: region
+      - name: item type
+      - name: product
+      - name: test
       table:
         table_columns:
-        - column_id: Total sales
+        - column_id: item type
           show_headline: false
-        - column_id: region
+        - column_id: product
           show_headline: false
-        ordered_column_ids:
-        - region
-        - Total sales
-        client_state: ""
-        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
-      chart:
-        type: BAR
-        chart_columns:
-        - column_id: Total sales
-        - column_id: region
-        axis_configs:
-        - x:
-          - region
-          "y":
-          - Total sales
-        client_state: ""
-        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {\"pivotSummariesState\": {}}},\"columnProperties\": [{\"columnId\": \"Measure names\",\"columnProperty\": {}},{\"columnId\": \"Measure values\",\"columnProperty\": {}},{\"columnId\": \"region\",\"columnProperty\": {}},{\"columnId\": \"Total sales\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"73c080b1-bcfb-42eb-9273-382fccf53187\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total sales\"],\"isOpposite\": false}},{\"id\": \"7910f379-5b22-4bd7-be02-9081715f58f1\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"region\"]}}],\"systemSeriesColors\": [{\"serieName\": \"be1040a3-25ff-4d38-811e-3783cb0ed0db\",\"color\": \"#2E75F0\"},{\"serieName\": \"Total sales\",\"color\": \"#2E75F0\"}]}"
-      display_mode: CHART_MODE
-    viz_guid: ff449ee0-a081-4a9d-b1a3-daf81b1a5bb3
-  - id: Viz_6
-    answer:
-      name: Total sales by region
-      tables:
-      - id: (Sample) Retail - Apparel
-        name: (Sample) Retail - Apparel
-        fqn: cd252e5c-b552-49a8-821d-3eadaa049cca
-      search_query: "by [region] count [item type]"
-      answer_columns:
-      - name: Number of item type
-      - name: region
-      table:
-        table_columns:
-        - column_id: Number of item type
-          show_headline: false
-        - column_id: region
+        - column_id: test
           show_headline: false
         ordered_column_ids:
-        - region
-        - Number of item type
+        - item type
+        - product
+        - test
         client_state: ""
-        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"widthState\": [{\"columnId\": \"item type\",\"width\": 163.9739227294922}]}"
       chart:
-        type: BAR
+        type: SCATTER
         chart_columns:
-        - column_id: Number of item type
-        - column_id: region
+        - column_id: item type
+        - column_id: product
+        - column_id: test
         axis_configs:
         - x:
-          - region
+          - product
           "y":
-          - Number of item type
+          - test
+          category:
+          - item type
         client_state: ""
-        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {\"stackedAsPercentFormat\": {\"category\": \"PERCENTAGE\",\"percentageFormatConfig\": {\"decimals\": 2.0,\"removeTrailingZeroes\": false},\"isCategoryEditable\": false},\"customProps\": \"{\\\"tileType\\\":null,\\\"advancedProperties\\\":{\\\"tooltip\\\":{\\\"enabled\\\":true,\\\"borderWidth\\\":\\\"1\\\",\\\"opacity\\\":\\\"\\\",\\\"label\\\":{},\\\"value\\\":{}},\\\"regression\\\":{\\\"lineWidth\\\":\\\"\\\"},\\\"gridlines\\\":{\\\"xAxis\\\":{},\\\"yAxis\\\":{}},\\\"answerLevelSettings\\\":{\\\"chart\\\":{\\\"backgroundStyle\\\":null},\\\"plotArea\\\":{\\\"backgroundStyle\\\":null},\\\"borderColor\\\":\\\"\\\",\\\"borderWidth\\\":\\\"\\\",\\\"connectingLines\\\":false},\\\"stackLabelStyles\\\":{\\\"align\\\":\\\"center\\\",\\\"backgroundColor\\\":\\\"\\\",\\\"borderColor\\\":\\\"\\\",\\\"borderWidth\\\":\\\"1\\\",\\\"maxCharacters\\\":\\\"\\\",\\\"style\\\":{}}},\\\"showLabel\\\":true,\\\"showComparison\\\":true,\\\"showSparkline\\\":true,\\\"showAnalyseChangeCta\\\":true,\\\"showAnomalies\\\":null,\\\"customCompare\\\":null}\",\"pivotSummariesState\": {}},\"kpiDisplayProperties\": {\"showChange\": true,\"showChangeAs\": \"PERCENT\",\"changeInterpretation\": \"UPWARD_IS_GOOD\",\"linkChangeColorsWithAnomaly\": true}},\"columnProperties\": [{\"columnId\": \"Measure names\",\"columnProperty\": {\"customProps\": \"{\\\"advancedProperties\\\":{\\\"dataLabels\\\":{\\\"align\\\":\\\"center\\\",\\\"backgroundColor\\\":\\\"\\\",\\\"borderColor\\\":\\\"\\\",\\\"borderWidth\\\":\\\"1\\\",\\\"filter\\\":null,\\\"maxCharacters\\\":\\\"\\\",\\\"style\\\":{\\\"isLinked\\\":false,\\\"linkedTo\\\":null}},\\\"enableMarkers\\\":null,\\\"lineStyle\\\":null,\\\"markerStyle\\\":null}}\",\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"abbreviatedPreviousDate\": \"\",\"handleNullData\": \"ZERO\",\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": false,\"showPreviousDateLabel\": false,\"showPreviousValue\": false}}},{\"columnId\": \"Measure values\",\"columnProperty\": {\"customProps\": \"{\\\"advancedProperties\\\":{\\\"dataLabels\\\":{\\\"align\\\":\\\"center\\\",\\\"backgroundColor\\\":\\\"\\\",\\\"borderColor\\\":\\\"\\\",\\\"borderWidth\\\":\\\"1\\\",\\\"filter\\\":null,\\\"maxCharacters\\\":\\\"\\\",\\\"style\\\":{\\\"isLinked\\\":false,\\\"linkedTo\\\":null}},\\\"enableMarkers\\\":null,\\\"lineStyle\\\":null,\\\"markerStyle\\\":null}}\",\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"abbreviatedPreviousDate\": \"\",\"handleNullData\": \"ZERO\",\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": false,\"showPreviousDateLabel\": false,\"showPreviousValue\": false}}},{\"columnId\": \"region\",\"columnProperty\": {\"customProps\": \"{\\\"advancedProperties\\\":{\\\"dataLabels\\\":{\\\"align\\\":\\\"center\\\",\\\"backgroundColor\\\":\\\"\\\",\\\"borderColor\\\":\\\"\\\",\\\"borderWidth\\\":\\\"1\\\",\\\"filter\\\":null,\\\"maxCharacters\\\":\\\"\\\",\\\"style\\\":{\\\"isLinked\\\":false,\\\"linkedTo\\\":null}},\\\"enableMarkers\\\":null,\\\"lineStyle\\\":null,\\\"markerStyle\\\":null}}\",\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"abbreviatedPreviousDate\": \"\",\"handleNullData\": \"ZERO\",\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": false,\"showPreviousDateLabel\": false,\"showPreviousValue\": false}}},{\"columnId\": \"Number of item type\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}}],\"axisProperties\": [{\"id\": \"7904d289-0ea0-4e65-bff3-c7125f0ef899\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Number of item type\"],\"isOpposite\": false}},{\"id\": \"8919be16-759e-4b8f-a9fc-1c9236dc02b9\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"region\"]}}],\"seriesColors\": [{\"serieName\": \"76b343bd-6026-4fd1-9927-a971bf9a27f1\",\"color\": \"#56D3A8\"}],\"systemSeriesColors\": [{\"serieName\": \"76b343bd-6026-4fd1-9927-a971bf9a27f1\",\"color\": \"#56D3A8\"},{\"serieName\": \"be1040a3-25ff-4d38-811e-3783cb0ed0db\",\"color\": \"#2E75F0\"},{\"serieName\": \"Number of item type\",\"color\": \"#2E75F0\"}]}"
-      display_mode: CHART_MODE
-    viz_guid: ba566076-885d-4969-9154-ea5f444ed988
-    action_object_associations:
-    - action_name: Export Raw Data
-      context: NONE
-      enabled: false
-    - action_name: deeplink
-      context: NONE
-      enabled: false
-    - action_name: show details
-      context: CONTEXT_MENU
-      enabled: true
-    - action_name: trial
-      context: NONE
-      enabled: false
-  - id: Viz_7
-    answer:
-      name: Total revenue
-      tables:
-      - id: case_study_worksheet
-        name: case_study_worksheet
-        fqn: 7e675e2f-93a5-4051-9c1e-2d8ed622554b
-      search_query: "[revenue] [Total Cost]"
-      answer_columns:
-      - name: Total Total Cost
-      - name: Total revenue
-      table:
-        table_columns:
-        - column_id: Total Total Cost
-          show_headline: false
-        - column_id: Total revenue
-          show_headline: false
-        ordered_column_ids:
-        - Total revenue
-        - Total Total Cost
-        client_state: ""
-        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
-      chart:
-        type: KPI
-        chart_columns:
-        - column_id: Total Total Cost
-        - column_id: Total revenue
-        axis_configs:
-        - "y":
-          - Total revenue
-        client_state: ""
-        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"chartSpecific\": {\"pivotSummariesState\": {}}},\"columnProperties\": [{\"columnId\": \"Total revenue\",\"columnProperty\": {}},{\"columnId\": \"Total Total Cost\",\"columnProperty\": {}},{\"columnId\": \"Measure names\",\"columnProperty\": {}},{\"columnId\": \"Measure values\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"9ea309c6-f49f-4d90-a2ec-9b514b3f9598\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total revenue\"],\"isOpposite\": false}},{\"id\": \"13dc93bc-dd8e-44b9-8418-d28d2a36d00d\",\"properties\": {\"axisType\": \"X\"}}]}"
-      display_mode: CHART_MODE
-      dynamic_name: Total revenue
-    viz_guid: 8a250ba9-9574-401a-a3f3-a82943dbfe6f
-  - id: Viz_8
-    answer:
-      name: "Total revenue by type, Product and Status, Measure names"
-      tables:
-      - id: case_study_worksheet
-        name: case_study_worksheet
-        fqn: 7e675e2f-93a5-4051-9c1e-2d8ed622554b
-      search_query: "[revenue] [Product] [Status] [TYPE] [inventory]"
-      answer_columns:
-      - name: Product
-      - name: Status
-      - name: TYPE
-      - name: Total inventory
-      - name: Total revenue
-      table:
-        table_columns:
-        - column_id: Product
-          show_headline: false
-        - column_id: Status
-          show_headline: false
-        - column_id: TYPE
-          show_headline: false
-        - column_id: Total inventory
-          show_headline: false
-        - column_id: Total revenue
-          show_headline: false
-        ordered_column_ids:
-        - Product
-        - Status
-        - TYPE
-        - Total revenue
-        - Total inventory
-        client_state: ""
-        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
-      chart:
-        type: PIVOT_TABLE
-        chart_columns:
-        - column_id: Measure names
-          type: MEASURE_NAMES
-        - column_id: Measure values
-          type: MEASURE_VALUES
-        - column_id: Product
-        - column_id: Status
-        - column_id: TYPE
-        - column_id: Total inventory
-        - column_id: Total revenue
-        axis_configs:
-        - x:
-          - TYPE
-          - Product
-          "y":
-          - Measure values
-          color:
-          - Measure names
-          measure_values:
-          - Total inventory
-          - Total revenue
-        - x:
-          - TYPE
-          "y":
-          - Measure values
-          color:
-          - Measure names
-          measure_values:
-          - Total inventory
-          - Total revenue
-        client_state: ""
-        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"chartSpecific\": {\"pivotState\": {\"fields\": [{\"dataField\": \"Measure names\",\"sortBy\": \"value\",\"sortBySummaryField\": \"Measure names\",\"sortOrder\": \"\",\"expanded\": true,\"area\": \"column\"},{\"dataField\": \"Product\",\"sortBy\": \"value\",\"sortBySummaryField\": \"\",\"sortOrder\": \"\",\"expanded\": true,\"area\": \"row\"}]},\"useFlatLayout\": false,\"isHeatmapOverlayed\": false,\"isStackedAsPercent\": false,\"stackedAsPercentFormat\": {\"category\": \"PERCENTAGE\",\"percentageFormatConfig\": {\"decimals\": 2.0,\"removeTrailingZeroes\": false},\"isCategoryEditable\": false},\"customProps\": \"{\\\"tileType\\\":null,\\\"advancedProperties\\\":{\\\"tooltip\\\":{\\\"enabled\\\":true,\\\"borderWidth\\\":\\\"1\\\",\\\"opacity\\\":\\\"\\\",\\\"label\\\":{},\\\"value\\\":{}},\\\"regression\\\":{\\\"lineWidth\\\":\\\"\\\"},\\\"gridlines\\\":{\\\"xAxis\\\":{},\\\"yAxis\\\":{}},\\\"answerLevelSettings\\\":{\\\"chart\\\":{\\\"backgroundStyle\\\":null},\\\"plotArea\\\":{\\\"backgroundStyle\\\":null},\\\"borderColor\\\":\\\"\\\",\\\"borderWidth\\\":\\\"\\\",\\\"connectingLines\\\":false}},\\\"showLabel\\\":true,\\\"showComparison\\\":true,\\\"showSparkline\\\":true,\\\"showAnalyseChangeCta\\\":true,\\\"showAnomalies\\\":null,\\\"customCompare\\\":null}\",\"pivotSummariesState\": {\"showRowGrandTotals\": false,\"showColumnGrandTotals\": false},\"showPivotSummaryPrior\": \"BOTH\"}},\"columnProperties\": [{\"columnId\": \"Product\",\"columnProperty\": {\"customProps\": \"{\\\"advancedProperties\\\":{\\\"dataLabels\\\":{\\\"align\\\":\\\"center\\\",\\\"backgroundColor\\\":\\\"\\\",\\\"borderColor\\\":\\\"\\\",\\\"borderWidth\\\":\\\"1\\\",\\\"filter\\\":null,\\\"maxCharacters\\\":\\\"\\\",\\\"style\\\":{\\\"isLinked\\\":false,\\\"linkedTo\\\":null}},\\\"enableMarkers\\\":null,\\\"lineStyle\\\":null,\\\"markerStyle\\\":null}}\"}},{\"columnId\": \"Status\",\"columnProperty\": {\"customProps\": \"{\\\"advancedProperties\\\":{\\\"dataLabels\\\":{\\\"align\\\":\\\"center\\\",\\\"backgroundColor\\\":\\\"\\\",\\\"borderColor\\\":\\\"\\\",\\\"borderWidth\\\":\\\"1\\\",\\\"filter\\\":null,\\\"maxCharacters\\\":\\\"\\\",\\\"style\\\":{\\\"isLinked\\\":false,\\\"linkedTo\\\":null}},\\\"enableMarkers\\\":null,\\\"lineStyle\\\":null,\\\"markerStyle\\\":null}}\"}},{\"columnId\": \"TYPE\",\"columnProperty\": {\"customProps\": \"{\\\"advancedProperties\\\":{\\\"dataLabels\\\":{\\\"align\\\":\\\"center\\\",\\\"backgroundColor\\\":\\\"\\\",\\\"borderColor\\\":\\\"\\\",\\\"borderWidth\\\":\\\"1\\\",\\\"filter\\\":null,\\\"maxCharacters\\\":\\\"\\\",\\\"style\\\":{\\\"isLinked\\\":false,\\\"linkedTo\\\":null}},\\\"enableMarkers\\\":null,\\\"lineStyle\\\":null,\\\"markerStyle\\\":null}}\"}},{\"columnId\": \"Total revenue\",\"columnProperty\": {\"customProps\": \"{\\\"advancedProperties\\\":{\\\"dataLabels\\\":{\\\"align\\\":\\\"center\\\",\\\"backgroundColor\\\":\\\"\\\",\\\"borderColor\\\":\\\"\\\",\\\"borderWidth\\\":\\\"1\\\",\\\"filter\\\":null,\\\"maxCharacters\\\":\\\"\\\",\\\"style\\\":{\\\"isLinked\\\":false,\\\"linkedTo\\\":null}},\\\"enableMarkers\\\":null,\\\"lineStyle\\\":null,\\\"markerStyle\\\":null}}\"}},{\"columnId\": \"Total inventory\",\"columnProperty\": {\"customProps\": \"{\\\"advancedProperties\\\":{\\\"dataLabels\\\":{\\\"align\\\":\\\"center\\\",\\\"backgroundColor\\\":\\\"\\\",\\\"borderColor\\\":\\\"\\\",\\\"borderWidth\\\":\\\"1\\\",\\\"filter\\\":null,\\\"maxCharacters\\\":\\\"\\\",\\\"style\\\":{\\\"isLinked\\\":false,\\\"linkedTo\\\":null}},\\\"enableMarkers\\\":null,\\\"lineStyle\\\":null,\\\"markerStyle\\\":null}}\"}},{\"columnId\": \"Measure names\",\"columnProperty\": {\"customProps\": \"{\\\"advancedProperties\\\":{\\\"dataLabels\\\":{\\\"align\\\":\\\"center\\\",\\\"backgroundColor\\\":\\\"\\\",\\\"borderColor\\\":\\\"\\\",\\\"borderWidth\\\":\\\"1\\\",\\\"filter\\\":null,\\\"maxCharacters\\\":\\\"\\\",\\\"style\\\":{\\\"isLinked\\\":false,\\\"linkedTo\\\":null}},\\\"enableMarkers\\\":null,\\\"lineStyle\\\":null,\\\"markerStyle\\\":null}}\"}},{\"columnId\": \"Measure values\",\"columnProperty\": {\"customProps\": \"{\\\"advancedProperties\\\":{\\\"dataLabels\\\":{\\\"align\\\":\\\"center\\\",\\\"backgroundColor\\\":\\\"\\\",\\\"borderColor\\\":\\\"\\\",\\\"borderWidth\\\":\\\"1\\\",\\\"filter\\\":null,\\\"maxCharacters\\\":\\\"\\\",\\\"style\\\":{\\\"isLinked\\\":false,\\\"linkedTo\\\":null}},\\\"enableMarkers\\\":null,\\\"lineStyle\\\":null,\\\"markerStyle\\\":null}}\"}}],\"axisProperties\": [{\"id\": \"8c3a8729-8fa0-4de0-9b0a-b2f27062f1e4\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total inventory\"],\"isOpposite\": false,\"customProps\": \"{\\\"advancedProperties\\\":{\\\"axisSettings\\\":{\\\"visible\\\":true,\\\"axisName\\\":{\\\"isLinked\\\":false,\\\"isAxisNameVisible\\\":true}},\\\"labels\\\":{\\\"isLinked\\\":false,\\\"enabled\\\":true,\\\"maxCharacters\\\":\\\"\\\"},\\\"ticks\\\":{\\\"showTicks\\\":false,\\\"tickWidth\\\":\\\"1\\\",\\\"tickLength\\\":\\\"5\\\",\\\"tickColor\\\":\\\"#5E5E5E\\\"}}}\"}},{\"id\": \"1308383a-8351-4874-a95a-61499d165535\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total revenue\"],\"isOpposite\": true,\"customProps\": \"{\\\"advancedProperties\\\":{\\\"axisSettings\\\":{\\\"visible\\\":true,\\\"axisName\\\":{\\\"isLinked\\\":false,\\\"isAxisNameVisible\\\":true}},\\\"labels\\\":{\\\"isLinked\\\":false,\\\"enabled\\\":true,\\\"maxCharacters\\\":\\\"\\\"},\\\"ticks\\\":{\\\"showTicks\\\":false,\\\"tickWidth\\\":\\\"1\\\",\\\"tickLength\\\":\\\"5\\\",\\\"tickColor\\\":\\\"#5E5E5E\\\"}}}\"}},{\"id\": \"a7e40555-bdb9-4dd8-8374-b63947f69018\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"TYPE\",\"Product\"],\"customProps\": \"{\\\"advancedProperties\\\":{\\\"axisSettings\\\":{\\\"visible\\\":true,\\\"axisName\\\":{\\\"isLinked\\\":false,\\\"isAxisNameVisible\\\":true}},\\\"labels\\\":{\\\"isLinked\\\":false,\\\"enabled\\\":true,\\\"maxCharacters\\\":\\\"\\\"},\\\"ticks\\\":{\\\"showTicks\\\":false,\\\"tickWidth\\\":\\\"1\\\",\\\"tickLength\\\":\\\"5\\\",\\\"tickColor\\\":\\\"#5E5E5E\\\"}}}\"}}]}"
-      display_mode: CHART_MODE
-    viz_guid: 8d9ad162-4b1e-4a5e-9dab-408f576c0746
-  - id: Viz_9
-    answer:
-      name: "Total revenue, Total Total Cost by type, Product and Measure names"
-      tables:
-      - id: case_study_worksheet
-        name: case_study_worksheet
-        fqn: 7e675e2f-93a5-4051-9c1e-2d8ed622554b
-      search_query: "[TYPE] [Product] [revenue] [Total Cost]"
-      answer_columns:
-      - name: Product
-      - name: TYPE
-      - name: Total Total Cost
-      - name: Total revenue
-      table:
-        table_columns:
-        - column_id: Product
-          show_headline: false
-        - column_id: TYPE
-          show_headline: false
-        - column_id: Total Total Cost
-          show_headline: false
-        - column_id: Total revenue
-          show_headline: false
-        ordered_column_ids:
-        - TYPE
-        - Product
-        - Total revenue
-        - Total Total Cost
-        client_state: ""
-        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
-      chart:
-        type: PIVOT_TABLE
-        chart_columns:
-        - column_id: Measure names
-          type: MEASURE_NAMES
-        - column_id: Measure values
-          type: MEASURE_VALUES
-        - column_id: Product
-        - column_id: TYPE
-        - column_id: Total Total Cost
-        - column_id: Total revenue
-        axis_configs:
-        - x:
-          - TYPE
-          - Product
-          "y":
-          - Measure values
-          color:
-          - Measure names
-          measure_values:
-          - Total revenue
-          - Total Total Cost
-        - x:
-          - TYPE
-          "y":
-          - Measure values
-          color:
-          - Measure names
-          measure_values:
-          - Total revenue
-          - Total Total Cost
-        - "y":
-          - Measure values
-          measure_values:
-          - Total revenue
-          - Total Total Cost
-        - x:
-          - TYPE
-          "y":
-          - Measure values
-          measure_values:
-          - Total revenue
-          - Total Total Cost
-        - "y":
-          - Measure values
-          color:
-          - Measure names
-          measure_values:
-          - Total revenue
-          - Total Total Cost
-        - x:
-          - TYPE
-          - Product
-          "y":
-          - Measure values
-          measure_values:
-          - Total revenue
-          - Total Total Cost
-        client_state: ""
-        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {\"pivotState\": {\"fields\": [{\"dataField\": \"Measure names\",\"sortBy\": \"value\",\"sortBySummaryField\": \"Measure names\",\"sortOrder\": \"\",\"expanded\": true,\"area\": \"column\"},{\"dataField\": \"Product\",\"sortBy\": \"value\",\"sortBySummaryField\": \"\",\"sortOrder\": \"\",\"expanded\": true,\"area\": \"row\"}]},\"isStackedAsPercent\": false,\"pivotSummariesState\": {}}},\"columnProperties\": [{\"columnId\": \"TYPE\",\"columnProperty\": {}},{\"columnId\": \"Product\",\"columnProperty\": {}},{\"columnId\": \"Total revenue\",\"columnProperty\": {}},{\"columnId\": \"Total Total Cost\",\"columnProperty\": {}},{\"columnId\": \"Measure names\",\"columnProperty\": {}},{\"columnId\": \"Measure values\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"0e83bf44-7ee5-451a-a0dd-fdd5fe94fe02\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total revenue\"],\"isOpposite\": false}},{\"id\": \"bede14d6-5551-47e3-8c7d-302a5bcab190\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total Total Cost\"],\"isOpposite\": true}},{\"id\": \"0664ffcb-c5f2-4146-a384-f5e790248667\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"TYPE\",\"Product\"]}}],\"systemSeriesColors\": [{\"serieName\": \"Total revenue\",\"color\": \"#48D1E0\"},{\"serieName\": \"Total Total Cost\",\"color\": \"#2E75F0\"}]}"
-      display_mode: CHART_MODE
-    viz_guid: f0f450e7-9073-42e8-a46c-c070d3fc3d0f
-  - id: Viz_10
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"chartSpecific\": {\"pivotSummariesState\": {}}},\"columnProperties\": [{\"columnId\": \"item type\",\"columnProperty\": {}},{\"columnId\": \"product\",\"columnProperty\": {}},{\"columnId\": \"f00d0c09-ed10-468a-8cfe-827f80e3ac4d\",\"columnProperty\": {}},{\"columnId\": \"b742adf1-9afd-46d3-b707-d1fe147646d8\",\"columnProperty\": {}},{\"columnId\": \"test\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"7138a467-ecfe-43ee-af93-54b8ea5d8254\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"test\"],\"isOpposite\": false}},{\"id\": \"ddd954ff-0233-41b2-ab41-631021c30dbe\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"product\"]}}]}"
+      display_mode: TABLE_MODE
+      dynamic_name: clickable link
+    viz_guid: c17fa83a-b158-450d-aa39-48ee3df8379e
+  - id: Viz_3
     answer:
       name: "Total quantity purchased, Total sales by item type, product and Measure names"
       tables:
@@ -618,60 +257,210 @@ liveboard:
       display_mode: CHART_MODE
       dynamic_name: "Total quantity purchased, Total sales by item type, product and Measure names"
     viz_guid: d5d11624-f71b-480c-bd6e-221e053dd909
-  - id: Viz_11
+  - id: Viz_4
+    answer:
+      name: "Total revenue, Total Total Cost by type, Product and Measure names"
+      tables:
+      - id: case_study_worksheet
+        name: case_study_worksheet
+        fqn: 7e675e2f-93a5-4051-9c1e-2d8ed622554b
+      search_query: "[TYPE] [Product] [revenue] [Total Cost]"
+      answer_columns:
+      - name: Product
+      - name: TYPE
+      - name: Total Total Cost
+      - name: Total revenue
+      table:
+        table_columns:
+        - column_id: Product
+          show_headline: false
+        - column_id: TYPE
+          show_headline: false
+        - column_id: Total Total Cost
+          show_headline: false
+        - column_id: Total revenue
+          show_headline: false
+        ordered_column_ids:
+        - TYPE
+        - Product
+        - Total revenue
+        - Total Total Cost
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: PIVOT_TABLE
+        chart_columns:
+        - column_id: Measure names
+          type: MEASURE_NAMES
+        - column_id: Measure values
+          type: MEASURE_VALUES
+        - column_id: Product
+        - column_id: TYPE
+        - column_id: Total Total Cost
+        - column_id: Total revenue
+        axis_configs:
+        - x:
+          - TYPE
+          - Product
+          "y":
+          - Measure values
+          color:
+          - Measure names
+          measure_values:
+          - Total revenue
+          - Total Total Cost
+        - x:
+          - TYPE
+          "y":
+          - Measure values
+          color:
+          - Measure names
+          measure_values:
+          - Total revenue
+          - Total Total Cost
+        - "y":
+          - Measure values
+          measure_values:
+          - Total revenue
+          - Total Total Cost
+        - x:
+          - TYPE
+          "y":
+          - Measure values
+          measure_values:
+          - Total revenue
+          - Total Total Cost
+        - "y":
+          - Measure values
+          color:
+          - Measure names
+          measure_values:
+          - Total revenue
+          - Total Total Cost
+        - x:
+          - TYPE
+          - Product
+          "y":
+          - Measure values
+          measure_values:
+          - Total revenue
+          - Total Total Cost
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {\"pivotState\": {\"fields\": [{\"dataField\": \"Measure names\",\"sortBy\": \"value\",\"sortBySummaryField\": \"Measure names\",\"sortOrder\": \"\",\"expanded\": true,\"area\": \"column\"},{\"dataField\": \"Product\",\"sortBy\": \"value\",\"sortBySummaryField\": \"\",\"sortOrder\": \"\",\"expanded\": true,\"area\": \"row\"}]},\"isStackedAsPercent\": false,\"pivotSummariesState\": {}}},\"columnProperties\": [{\"columnId\": \"TYPE\",\"columnProperty\": {}},{\"columnId\": \"Product\",\"columnProperty\": {}},{\"columnId\": \"Total revenue\",\"columnProperty\": {}},{\"columnId\": \"Total Total Cost\",\"columnProperty\": {}},{\"columnId\": \"Measure names\",\"columnProperty\": {}},{\"columnId\": \"Measure values\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"0e83bf44-7ee5-451a-a0dd-fdd5fe94fe02\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total revenue\"],\"isOpposite\": false}},{\"id\": \"bede14d6-5551-47e3-8c7d-302a5bcab190\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total Total Cost\"],\"isOpposite\": true}},{\"id\": \"0664ffcb-c5f2-4146-a384-f5e790248667\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"TYPE\",\"Product\"]}}],\"systemSeriesColors\": [{\"serieName\": \"Total revenue\",\"color\": \"#48D1E0\"},{\"serieName\": \"Total Total Cost\",\"color\": \"#2E75F0\"}]}"
+      display_mode: CHART_MODE
+    viz_guid: f0f450e7-9073-42e8-a46c-c070d3fc3d0f
+  - id: Viz_5
     viz_guid: a0bf4519-4ba4-4b05-9b02-9f9903760a63
     note_tile:
       html_parsed_string: "<p class=\"theme-module__editor-paragraph\"><span style=\"white-space: pre-wrap;\">Test</span></p><hr><h1 class=\"theme-module__editor-h1\"><a href=\"https://www.flaticon.com/free-icons/overview\" target=\"_blank\" rel=\"noreferrer\" class=\"theme-module__editor-link\"><span style=\"white-space: pre-wrap;\">Link</span></a><span style=\"white-space: pre-wrap;\"> </span></h1><p class=\"theme-module__editor-paragraph\"><br></p><div class=\"pinboard-note-tile-module__noteTileBg editor-module__bgNode\" style=\"background-color: rgb(255, 204, 179);\"></div>"
-  - id: Viz_12
+  - id: Viz_6
     answer:
-      name: clickable link
+      name: Total sales by Monthly date
       tables:
       - id: (Sample) Retail - Apparel
         name: (Sample) Retail - Apparel
         fqn: cd252e5c-b552-49a8-821d-3eadaa049cca
-      formulas:
-      - id: formula_test
-        name: test
-        expr: "concat ( \"{caption}\" , [item type] , \"{/caption}\" , \"https://www.google.com/search?q=\" , [item type] )"
-        was_auto_generated: false
-      search_query: "[item type] [product] [formula_test]"
+      search_query: "[sales] [date].monthly"
       answer_columns:
-      - name: item type
-      - name: product
-      - name: test
+      - name: Month(date)
+      - name: Total sales
       table:
         table_columns:
-        - column_id: item type
+        - column_id: Month(date)
           show_headline: false
-        - column_id: product
-          show_headline: false
-        - column_id: test
+        - column_id: Total sales
           show_headline: false
         ordered_column_ids:
-        - item type
-        - product
-        - test
+        - Month(date)
+        - Total sales
         client_state: ""
-        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"widthState\": [{\"columnId\": \"item type\",\"width\": 163.9739227294922}]}"
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
       chart:
-        type: SCATTER
+        type: KPI
         chart_columns:
-        - column_id: item type
-        - column_id: product
-        - column_id: test
+        - column_id: Month(date)
+        - column_id: Total sales
         axis_configs:
         - x:
-          - product
+          - Month(date)
           "y":
-          - test
-          category:
-          - item type
+          - Total sales
         client_state: ""
-        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"chartSpecific\": {\"pivotSummariesState\": {}}},\"columnProperties\": [{\"columnId\": \"item type\",\"columnProperty\": {}},{\"columnId\": \"product\",\"columnProperty\": {}},{\"columnId\": \"f00d0c09-ed10-468a-8cfe-827f80e3ac4d\",\"columnProperty\": {}},{\"columnId\": \"b742adf1-9afd-46d3-b707-d1fe147646d8\",\"columnProperty\": {}},{\"columnId\": \"test\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"7138a467-ecfe-43ee-af93-54b8ea5d8254\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"test\"],\"isOpposite\": false}},{\"id\": \"ddd954ff-0233-41b2-ab41-631021c30dbe\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"product\"]}}]}"
-      display_mode: TABLE_MODE
-      dynamic_name: clickable link
-    viz_guid: c17fa83a-b158-450d-aa39-48ee3df8379e
-  - id: Viz_13
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"chartSpecific\": {\"pivotSummariesState\": {}}},\"columnProperties\": [{\"columnId\": \"Total sales\",\"columnProperty\": {\"kpiColumnProperties\": {\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"Measure names\",\"columnProperty\": {\"kpiColumnProperties\": {\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"Measure values\",\"columnProperty\": {\"kpiColumnProperties\": {\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"Month(date)\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"324b07b5-8d1c-42ff-ab76-0e808b53709a\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total sales\"],\"isOpposite\": false}},{\"id\": \"8ba2b682-75fb-4bfc-8467-48ef57eb27e1\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Month(date)\"]}}],\"systemSeriesColors\": [{\"serieName\": \"Total sales\",\"color\": \"#2E75F0\"}]}"
+      display_mode: CHART_MODE
+    viz_guid: 09643774-eb76-4cf5-94d6-d87325f0a44f
+  - id: Viz_7
+    answer:
+      name: Total sales by region
+      tables:
+      - id: (Sample) Retail - Apparel
+        name: (Sample) Retail - Apparel
+        fqn: cd252e5c-b552-49a8-821d-3eadaa049cca
+      search_query: "top 5 [sales] by [region]"
+      answer_columns:
+      - name: Total sales
+      - name: region
+      table:
+        table_columns:
+        - column_id: Total sales
+          show_headline: false
+        - column_id: region
+          show_headline: false
+        ordered_column_ids:
+        - region
+        - Total sales
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: BAR
+        chart_columns:
+        - column_id: Total sales
+        - column_id: region
+        axis_configs:
+        - x:
+          - region
+          "y":
+          - Total sales
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {\"pivotSummariesState\": {}}},\"columnProperties\": [{\"columnId\": \"Measure names\",\"columnProperty\": {}},{\"columnId\": \"Measure values\",\"columnProperty\": {}},{\"columnId\": \"region\",\"columnProperty\": {}},{\"columnId\": \"Total sales\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"73c080b1-bcfb-42eb-9273-382fccf53187\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total sales\"],\"isOpposite\": false}},{\"id\": \"7910f379-5b22-4bd7-be02-9081715f58f1\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"region\"]}}],\"systemSeriesColors\": [{\"serieName\": \"be1040a3-25ff-4d38-811e-3783cb0ed0db\",\"color\": \"#2E75F0\"},{\"serieName\": \"Total sales\",\"color\": \"#2E75F0\"}]}"
+      display_mode: CHART_MODE
+    viz_guid: ff449ee0-a081-4a9d-b1a3-daf81b1a5bb3
+  - id: Viz_8
+    answer:
+      name: Total revenue
+      tables:
+      - id: case_study_worksheet
+        name: case_study_worksheet
+        fqn: 7e675e2f-93a5-4051-9c1e-2d8ed622554b
+      search_query: "[revenue] [Total Cost]"
+      answer_columns:
+      - name: Total Total Cost
+      - name: Total revenue
+      table:
+        table_columns:
+        - column_id: Total Total Cost
+          show_headline: false
+        - column_id: Total revenue
+          show_headline: false
+        ordered_column_ids:
+        - Total revenue
+        - Total Total Cost
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Total Total Cost
+        - column_id: Total revenue
+        axis_configs:
+        - "y":
+          - Total revenue
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"chartSpecific\": {\"pivotSummariesState\": {}}},\"columnProperties\": [{\"columnId\": \"Total revenue\",\"columnProperty\": {}},{\"columnId\": \"Total Total Cost\",\"columnProperty\": {}},{\"columnId\": \"Measure names\",\"columnProperty\": {}},{\"columnId\": \"Measure values\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"9ea309c6-f49f-4d90-a2ec-9b514b3f9598\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total revenue\"],\"isOpposite\": false}},{\"id\": \"13dc93bc-dd8e-44b9-8418-d28d2a36d00d\",\"properties\": {\"axisType\": \"X\"}}]}"
+      display_mode: CHART_MODE
+      dynamic_name: Total revenue
+    viz_guid: 8a250ba9-9574-401a-a3f3-a82943dbfe6f
+  - id: Viz_9
     answer:
       name: Total quantity purchased by Monthly date
       tables:
@@ -708,6 +497,187 @@ liveboard:
       display_mode: CHART_MODE
       dynamic_name: Total quantity purchased by Monthly date
     viz_guid: 379202ae-b4f9-4f05-ba9e-788da1522831
+  - id: Viz_10
+    answer:
+      name: "Total Net Sales, Total Profit Amount, Total Profit Margin, Total Quantity Sold by Sub Category"
+      tables:
+      - id: Sales Performance
+        name: Sales Performance
+        fqn: 252e23ae-d3b2-4249-a610-595de389aa7b
+      search_query: "[Net Sales] [Profit Amount] [Profit Margin] [Quantity Sold] by [Sub Category]"
+      answer_columns:
+      - name: Sub Category
+      - name: Total Net Sales
+      - name: Total Profit Amount
+      - name: Total Profit Margin
+      - name: Total Quantity Sold
+      table:
+        table_columns:
+        - column_id: Sub Category
+          show_headline: false
+        - column_id: Total Net Sales
+          show_headline: false
+        - column_id: Total Profit Amount
+          show_headline: false
+        - column_id: Total Profit Margin
+          show_headline: false
+        - column_id: Total Quantity Sold
+          show_headline: false
+        ordered_column_ids:
+        - Sub Category
+        - Total Net Sales
+        - Total Profit Amount
+        - Total Profit Margin
+        - Total Quantity Sold
+        client_state: ""
+      chart:
+        type: ADVANCED_COLUMN
+        chart_columns:
+        - column_id: Sub Category
+        - column_id: Total Net Sales
+        - column_id: Total Profit Amount
+        - column_id: Total Profit Margin
+        - column_id: Total Quantity Sold
+        client_state: ""
+        custom_chart_config:
+        - key: basic
+          dimensions:
+          - key: x-axis
+            axes:
+            - type: FLAT
+              column: Sub Category
+            mode: AXIS_DRIVEN
+          - key: y-axis
+            axes:
+            - type: FLAT
+              column: Total Net Sales
+            - type: FLAT
+              column: Total Profit Amount
+            - type: FLAT
+              column: Total Profit Margin
+            mode: AXIS_DRIVEN
+          - key: slice-with-color
+            mode: AXIS_DRIVEN
+          - key: trellis-by
+            mode: AXIS_DRIVEN
+      display_mode: TABLE_MODE
+    viz_guid: e9096f5b-2560-4267-9aee-697fabc70c33
+  - id: Viz_11
+    answer:
+      name: "Daily date, Total sales"
+      tables:
+      - id: (Sample) Retail - Apparel
+        name: (Sample) Retail - Apparel
+        fqn: cd252e5c-b552-49a8-821d-3eadaa049cca
+      search_query: "[sales] [date].daily"
+      answer_columns:
+      - name: Day(date)
+      - name: Total sales
+      table:
+        table_columns:
+        - column_id: Day(date)
+          show_headline: false
+        - column_id: Total sales
+          show_headline: false
+        ordered_column_ids:
+        - Day(date)
+        - Total sales
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: MUZE_STUDIO
+        chart_columns:
+        - column_id: Day(date)
+        - column_id: Total sales
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {\"pivotSummariesState\": {}}},\"columnProperties\": [{\"columnId\": \"Total sales\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"abbreviatedPreviousDate\": \"\",\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"4c07ed8b-a2cb-4365-b6da-fadca4d2e255\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"abbreviatedPreviousDate\": \"\",\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"8109454e-fbc3-4193-993e-1123c22d2322\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"abbreviatedPreviousDate\": \"\",\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}}],\"axisProperties\": [{\"id\": \"ec2a558b-a110-488c-8bcd-f8e0b8284e4c\",\"properties\": {\"axisType\": \"X\"}}],\"systemSeriesColors\": [{\"serieName\": \"Total sales\",\"color\": \"#2E75F0\"}]}"
+        custom_chart_config:
+        - key: basic
+          dimensions:
+          - key: fields
+            columns:
+            - Day(date)
+            - Total sales
+            mode: COLUMN_DRIVEN
+        custom_visual_props: "{\"clientState\":\"{\\\"version\\\":1,\\\"playground\\\":{\\\"version\\\":\\\"v1\\\",\\\"code\\\":{\\\"jsCodeBase64\\\":\\\"Ly8g4pSA4pSAIEluaXQg4pSA4pSACmNvbnN0IHsgbXV6ZSwgZ2V0RGF0YUZyb21TZWFyY2hRdWVyeSwgZXZlbnRzIH0gPSB2aXo7CmNvbnN0IHsgRGF0YU1vZGVsIH0gPSBtdXplOwoKLy8g4pSA4pSAIENvbHVtbiBOYW1lcyAoZW5zdXJlIHRoZXNlIEVYQUNUTFkgbWF0Y2ggcXVlcnkgdG9rZW5zKSDilIDilIAKY29uc3QgREFURV9GSUVMRCA9ICdEYXkoZGF0ZSknOwpjb25zdCBTQUxFU19GSUVMRCA9ICdUb3RhbCBzYWxlcyc7Cgp0cnkgewogIC8vIOKUgOKUgCBMb2FkIGRhdGEg4pSA4pSACiAgY29uc3QgcXVlcnlEYXRhID0gYXdhaXQgZ2V0RGF0YUZyb21TZWFyY2hRdWVyeSgpOwogIGNvbnNvbGUubG9nKCdRdWVyeSBEYXRhOicsIHF1ZXJ5RGF0YSk7Cgpjb25zdCBkbSA9IHF1ZXJ5RGF0YTsgCgogIC8vIOKUgOKUgCBDaGFydCBjb250YWluZXIg4pSA4pSACiAgY29uc3QgY2hhcnRFbCA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdjaGFydCcpOwoKICBpZiAoIWNoYXJ0RWwpIHsKICAgIHRocm93IG5ldyBFcnJvcignQ2hhcnQgY29udGFpbmVyICNjaGFydCBub3QgZm91bmQnKTsKICB9CgogIGNvbnN0IHdpZHRoID0gY2hhcnRFbC5jbGllbnRXaWR0aCB8fCA4MDA7CiAgY29uc3QgaGVpZ2h0ID0gY2hhcnRFbC5jbGllbnRIZWlnaHQgfHwgNDAwOwoKICAvLyDilIDilIAgQ2hhcnQgY29uZmlnIOKUgOKUgAogIGNvbnN0IGNoYXJ0Q29uZmlnID0gewogICAgbGVnZW5kOiB7IHNob3c6IGZhbHNlIH0sCiAgICBheGVzOiB7CiAgICAgIHg6IHsKICAgICAgICBzaG93QXhpc05hbWU6IHRydWUsCiAgICAgICAgbmFtZTogJ0RhdGUnLAogICAgICAgIGxhYmVsczogeyByb3RhdGlvbjogLTQ1IH0KICAgICAgfSwKICAgICAgeTogewogICAgICAgIHNob3dBeGlzTmFtZTogdHJ1ZSwKICAgICAgICBuYW1lOiAnVG90YWwgc2FsZXMnLAogICAgICAgIHRpY2tGb3JtYXQ6ICh2YWwpID0+IHsKICAgICAgICAgIGNvbnN0IG51bSA9IHR5cGVvZiB2YWwgPT09ICdvYmplY3QnID8gdmFsLnJhd1ZhbHVlIDogdmFsOwogICAgICAgICAgaWYgKG51bSA+PSAxMDAwKSByZXR1cm4gYCQkeyhudW0gLyAxMDAwKS50b0ZpeGVkKDApfUtgOwogICAgICAgICAgcmV0dXJuIGAkJHtudW19YDsKICAgICAgICB9CiAgICAgIH0KICAgIH0sCiAgICBncmlkTGluZXM6IHsKICAgICAgeTogeyBzaG93OiB0cnVlIH0sCiAgICAgIHg6IHsgc2hvdzogZmFsc2UgfQogICAgfQogIH07CgogIC8vIOKUgOKUgCBMYXllcnMg4pSA4pSACiAgY29uc3QgbGluZUxheWVyID0gWwogICAgewogICAgICBtYXJrOiAnbGluZScsCiAgICAgIGVuY29kaW5nOiB7CiAgICAgICAgY29sb3I6IHsgdmFsdWU6ICgpID0+ICcjNGY0NmU1JyB9CiAgICAgIH0KICAgIH0sCiAgICB7CiAgICAgIG1hcms6ICdwb2ludCcsCiAgICAgIGVuY29kaW5nOiB7CiAgICAgICAgY29sb3I6IHsgdmFsdWU6ICgpID0+ICcjNGY0NmU1JyB9LAogICAgICAgIHNpemU6IHsgdmFsdWU6ICgpID0+IDAuMDUgfSwKICAgICAgICBvcGFjaXR5OiB7IHZhbHVlOiAoKSA9PiAxIH0KICAgICAgfQogICAgfQogIF07CgogIGNvbnN0IGJhckxheWVyID0gWwogICAgewogICAgICBtYXJrOiAnYmFyJywKICAgICAgZW5jb2Rpbmc6IHsKICAgICAgICBjb2xvcjogeyB2YWx1ZTogKCkgPT4gJyM0ZjQ2ZTUnIH0sCiAgICAgICAgb3BhY2l0eTogeyB2YWx1ZTogKCkgPT4gMC44NSB9CiAgICAgIH0KICAgIH0KICBdOwoKICAvLyDilIDilIAgQ3JlYXRlIGNhbnZhcyDilIDilIAKICBjb25zdCBjYW52YXMgPSBtdXplLmNhbnZhcygpOwoKICBsZXQgY3VycmVudE1hcmsgPSAnbGluZSc7CgogIGNhbnZhcwogICAgLmRhdGEoZG0pCiAgICAucm93cyhbU0FMRVNfRklFTERdKQogICAgLmNvbHVtbnMoW0RBVEVfRklFTERdKQogICAgLmxheWVycyhsaW5lTGF5ZXIpCiAgICAuY29uZmlnKGNoYXJ0Q29uZmlnKQogICAgLnRpdGxlKCdUb3RhbCBTYWxlcyBieSBEYXknLCB7IGFsaWduOiAnbGVmdCcgfSkKICAgIC53aWR0aCh3aWR0aCkKICAgIC5oZWlnaHQoaGVpZ2h0KQogICAgLm1vdW50KCcjY2hhcnQnKTsKCiAgLy8g4pSA4pSAIENoYXJ0IFN3aXRjaGVyIOKUgOKUgAogIGNvbnN0IGJ0bkxpbmUgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnYnRuLWxpbmUnKTsKICBjb25zdCBidG5CYXIgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnYnRuLWJhcicpOwoKICBmdW5jdGlvbiBzd2l0Y2hDaGFydChtYXJrKSB7CiAgICBpZiAoY3VycmVudE1hcmsgPT09IG1hcmspIHJldHVybjsKICAgIGN1cnJlbnRNYXJrID0gbWFyazsKCiAgICBpZiAobWFyayA9PT0gJ2xpbmUnKSB7CiAgICAgIGJ0bkxpbmU/LmNsYXNzTGlzdC5hZGQoJ2FjdGl2ZScpOwogICAgICBidG5CYXI/LmNsYXNzTGlzdC5yZW1vdmUoJ2FjdGl2ZScpOwogICAgICBjYW52YXMubGF5ZXJzKGxpbmVMYXllcik7CiAgICB9IGVsc2UgewogICAgICBidG5CYXI/LmNsYXNzTGlzdC5hZGQoJ2FjdGl2ZScpOwogICAgICBidG5MaW5lPy5jbGFzc0xpc3QucmVtb3ZlKCdhY3RpdmUnKTsKICAgICAgY2FudmFzLmxheWVycyhiYXJMYXllcik7CiAgICB9CiAgfQoKICAvLyBTYWZlIGV2ZW50IGJpbmRpbmcKICBpZiAoYnRuTGluZSAmJiBidG5CYXIpIHsKICAgIGJ0bkxpbmUuYWRkRXZlbnRMaXN0ZW5lcignY2xpY2snLCAoKSA9PiBzd2l0Y2hDaGFydCgnbGluZScpKTsKICAgIGJ0bkJhci5hZGRFdmVudExpc3RlbmVyKCdjbGljaycsICgpID0+IHN3aXRjaENoYXJ0KCdiYXInKSk7CiAgfQoKICAvLyDilIDilIAg4pyFIElNUE9SVEFOVDogRW1pdCByZW5kZXIgY29tcGxldGUgQUZURVIgcmVuZGVyIOKUgOKUgAogIHJlcXVlc3RBbmltYXRpb25GcmFtZSgoKSA9PiB7CiAgICBldmVudHMuZW1pdFJlbmRlckNvbXBsZXRlZEV2ZW50KCk7CiAgfSk7Cgp9IGNhdGNoIChlcnIpIHsKICBjb25zb2xlLmVycm9yKCdDaGFydCBFcnJvcjonLCBlcnIpOwoKICAvLyBFdmVuIG9uIGVycm9yLCBlbWl0IGV2ZW50IHRvIGF2b2lkIHRpbWVvdXQKICBldmVudHMuZW1pdFJlbmRlckNvbXBsZXRlZEV2ZW50KCk7Cn0\\u003d\\\",\\\"cssCodeBase64\\\":\\\"KiB7IGJveC1zaXppbmc6IGJvcmRlci1ib3g7IG1hcmdpbjogMDsgcGFkZGluZzogMDsgfQoKYm9keSB7CiAgZm9udC1mYW1pbHk6IC1hcHBsZS1zeXN0ZW0sIEJsaW5rTWFjU3lzdGVtRm9udCwgJ1NlZ29lIFVJJywgc2Fucy1zZXJpZjsKICBiYWNrZ3JvdW5kOiAjZjVmNmZhOwp9CgojYXBwIHsKICBkaXNwbGF5OiBmbGV4OwogIGZsZXgtZGlyZWN0aW9uOiBjb2x1bW47CiAgaGVpZ2h0OiAxMDB2aDsKICBwYWRkaW5nOiAxNnB4OwogIGdhcDogMTJweDsKfQoKI3N3aXRjaGVyIHsKICBkaXNwbGF5OiBmbGV4OwogIGdhcDogOHB4OwogIGFsaWduLWl0ZW1zOiBjZW50ZXI7Cn0KCi5jaGFydC1idG4gewogIGRpc3BsYXk6IGlubGluZS1mbGV4OwogIGFsaWduLWl0ZW1zOiBjZW50ZXI7CiAgZ2FwOiA2cHg7CiAgcGFkZGluZzogN3B4IDE4cHg7CiAgYm9yZGVyOiAxLjVweCBzb2xpZCAjZDBkNWRkOwogIGJvcmRlci1yYWRpdXM6IDhweDsKICBiYWNrZ3JvdW5kOiAjZmZmZmZmOwogIGNvbG9yOiAjMzQ0MDU0OwogIGZvbnQtc2l6ZTogMTRweDsKICBmb250LXdlaWdodDogNTAwOwogIGN1cnNvcjogcG9pbnRlcjsKICB0cmFuc2l0aW9uOiBhbGwgMC4xOHMgZWFzZTsKfQoKLmNoYXJ0LWJ0bjpob3ZlciB7CiAgYmFja2dyb3VuZDogI2YwZjRmZjsKICBib3JkZXItY29sb3I6ICM0YTZjZjc7CiAgY29sb3I6ICM0YTZjZjc7Cn0KCi5jaGFydC1idG4uYWN0aXZlIHsKICBiYWNrZ3JvdW5kOiAjNGE2Y2Y3OwogIGJvcmRlci1jb2xvcjogIzRhNmNmNzsKICBjb2xvcjogI2ZmZmZmZjsKICBib3gtc2hhZG93OiAwIDJweCA4cHggcmdiYSg3NCwgMTA4LCAyNDcsIDAuMyk7Cn0KCiNjaGFydCB7CiAgZmxleDogMTsKICBiYWNrZ3JvdW5kOiAjZmZmZmZmOwogIGJvcmRlci1yYWRpdXM6IDEycHg7CiAgYm94LXNoYWRvdzogMCAxcHggNHB4IHJnYmEoMCwwLDAsMC4wOCk7CiAgb3ZlcmZsb3c6IGhpZGRlbjsKfQ\\u003d\\u003d\\\",\\\"htmlCodeBase64\\\":\\\"PGRpdiBpZD0iYXBwIj4KICA8ZGl2IGlkPSJzd2l0Y2hlciI+CiAgICA8YnV0dG9uIGlkPSJidG4tbGluZSIgY2xhc3M9ImNoYXJ0LWJ0biBhY3RpdmUiIG9uY2xpY2s9InN3aXRjaENoYXJ0KCdsaW5lJykiPgogICAgICDwn5OIIExpbmUKICAgIDwvYnV0dG9uPgogICAgPGJ1dHRvbiBpZD0iYnRuLWJhciIgY2xhc3M9ImNoYXJ0LWJ0biIgb25jbGljaz0ic3dpdGNoQ2hhcnQoJ2JhcicpIj4KICAgICAg8J+TiiBCYXIKICAgIDwvYnV0dG9uPgogIDwvZGl2PgogIDxkaXYgaWQ9ImNoYXJ0Ij48L2Rpdj4KPC9kaXY+\\\"},\\\"splitSizes\\\":[55,45],\\\"editorConsoleSplitSizes\\\":[70,30]}}\",\"axisVisualProps\":{},\"columnVisualProps\":{},\"dataLabelVisualProps\":{},\"tooltipVisualProps\":{},\"legendVisualProps\":{},\"displayVisualProps\":{}}"
+      display_mode: CHART_MODE
+    viz_guid: 8b3211ad-2d84-4bc9-bcf2-ed629afdaf8d
+  - id: Viz_12
+    viz_guid: e6bf6e59-c56e-4b6b-bd2e-fcc85d3bfe8c
+    ai_tile:
+      target_agent: insight_code_runner
+      analysis_code: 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
+      template_id: text_long_form
+  - id: Viz_13
+    answer:
+      name: "Total revenue by type, Product and Status, Measure names"
+      tables:
+      - id: case_study_worksheet
+        name: case_study_worksheet
+        fqn: 7e675e2f-93a5-4051-9c1e-2d8ed622554b
+      search_query: "[revenue] [Product] [Status] [TYPE] [inventory]"
+      answer_columns:
+      - name: Product
+      - name: Status
+      - name: TYPE
+      - name: Total inventory
+      - name: Total revenue
+      table:
+        table_columns:
+        - column_id: Product
+          show_headline: false
+        - column_id: Status
+          show_headline: false
+        - column_id: TYPE
+          show_headline: false
+        - column_id: Total inventory
+          show_headline: false
+        - column_id: Total revenue
+          show_headline: false
+        ordered_column_ids:
+        - Product
+        - Status
+        - TYPE
+        - Total revenue
+        - Total inventory
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: PIVOT_TABLE
+        chart_columns:
+        - column_id: Measure names
+          type: MEASURE_NAMES
+        - column_id: Measure values
+          type: MEASURE_VALUES
+        - column_id: Product
+        - column_id: Status
+        - column_id: TYPE
+        - column_id: Total inventory
+        - column_id: Total revenue
+        axis_configs:
+        - x:
+          - TYPE
+          - Product
+          "y":
+          - Measure values
+          color:
+          - Measure names
+          measure_values:
+          - Total inventory
+          - Total revenue
+        - x:
+          - TYPE
+          "y":
+          - Measure values
+          color:
+          - Measure names
+          measure_values:
+          - Total inventory
+          - Total revenue
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"chartSpecific\": {\"pivotState\": {\"fields\": [{\"dataField\": \"Measure names\",\"sortBy\": \"value\",\"sortBySummaryField\": \"Measure names\",\"sortOrder\": \"\",\"expanded\": true,\"area\": \"column\"},{\"dataField\": \"Product\",\"sortBy\": \"value\",\"sortBySummaryField\": \"\",\"sortOrder\": \"\",\"expanded\": true,\"area\": \"row\"}]},\"useFlatLayout\": false,\"isHeatmapOverlayed\": false,\"isStackedAsPercent\": false,\"stackedAsPercentFormat\": {\"category\": \"PERCENTAGE\",\"percentageFormatConfig\": {\"decimals\": 2.0,\"removeTrailingZeroes\": false},\"isCategoryEditable\": false},\"customProps\": \"{\\\"tileType\\\":null,\\\"advancedProperties\\\":{\\\"tooltip\\\":{\\\"enabled\\\":true,\\\"borderWidth\\\":\\\"1\\\",\\\"opacity\\\":\\\"\\\",\\\"label\\\":{},\\\"value\\\":{}},\\\"regression\\\":{\\\"lineWidth\\\":\\\"\\\"},\\\"gridlines\\\":{\\\"xAxis\\\":{},\\\"yAxis\\\":{}},\\\"answerLevelSettings\\\":{\\\"chart\\\":{\\\"backgroundStyle\\\":null},\\\"plotArea\\\":{\\\"backgroundStyle\\\":null},\\\"borderColor\\\":\\\"\\\",\\\"borderWidth\\\":\\\"\\\",\\\"connectingLines\\\":false}},\\\"showLabel\\\":true,\\\"showComparison\\\":true,\\\"showSparkline\\\":true,\\\"showAnalyseChangeCta\\\":true,\\\"showAnomalies\\\":null,\\\"customCompare\\\":null}\",\"pivotSummariesState\": {\"showRowGrandTotals\": false,\"showColumnGrandTotals\": false},\"showPivotSummaryPrior\": \"BOTH\"}},\"columnProperties\": [{\"columnId\": \"Product\",\"columnProperty\": {\"customProps\": \"{\\\"advancedProperties\\\":{\\\"dataLabels\\\":{\\\"align\\\":\\\"center\\\",\\\"backgroundColor\\\":\\\"\\\",\\\"borderColor\\\":\\\"\\\",\\\"borderWidth\\\":\\\"1\\\",\\\"filter\\\":null,\\\"maxCharacters\\\":\\\"\\\",\\\"style\\\":{\\\"isLinked\\\":false,\\\"linkedTo\\\":null}},\\\"enableMarkers\\\":null,\\\"lineStyle\\\":null,\\\"markerStyle\\\":null}}\"}},{\"columnId\": \"Status\",\"columnProperty\": {\"customProps\": \"{\\\"advancedProperties\\\":{\\\"dataLabels\\\":{\\\"align\\\":\\\"center\\\",\\\"backgroundColor\\\":\\\"\\\",\\\"borderColor\\\":\\\"\\\",\\\"borderWidth\\\":\\\"1\\\",\\\"filter\\\":null,\\\"maxCharacters\\\":\\\"\\\",\\\"style\\\":{\\\"isLinked\\\":false,\\\"linkedTo\\\":null}},\\\"enableMarkers\\\":null,\\\"lineStyle\\\":null,\\\"markerStyle\\\":null}}\"}},{\"columnId\": \"TYPE\",\"columnProperty\": {\"customProps\": \"{\\\"advancedProperties\\\":{\\\"dataLabels\\\":{\\\"align\\\":\\\"center\\\",\\\"backgroundColor\\\":\\\"\\\",\\\"borderColor\\\":\\\"\\\",\\\"borderWidth\\\":\\\"1\\\",\\\"filter\\\":null,\\\"maxCharacters\\\":\\\"\\\",\\\"style\\\":{\\\"isLinked\\\":false,\\\"linkedTo\\\":null}},\\\"enableMarkers\\\":null,\\\"lineStyle\\\":null,\\\"markerStyle\\\":null}}\"}},{\"columnId\": \"Total revenue\",\"columnProperty\": {\"customProps\": \"{\\\"advancedProperties\\\":{\\\"dataLabels\\\":{\\\"align\\\":\\\"center\\\",\\\"backgroundColor\\\":\\\"\\\",\\\"borderColor\\\":\\\"\\\",\\\"borderWidth\\\":\\\"1\\\",\\\"filter\\\":null,\\\"maxCharacters\\\":\\\"\\\",\\\"style\\\":{\\\"isLinked\\\":false,\\\"linkedTo\\\":null}},\\\"enableMarkers\\\":null,\\\"lineStyle\\\":null,\\\"markerStyle\\\":null}}\"}},{\"columnId\": \"Total inventory\",\"columnProperty\": {\"customProps\": \"{\\\"advancedProperties\\\":{\\\"dataLabels\\\":{\\\"align\\\":\\\"center\\\",\\\"backgroundColor\\\":\\\"\\\",\\\"borderColor\\\":\\\"\\\",\\\"borderWidth\\\":\\\"1\\\",\\\"filter\\\":null,\\\"maxCharacters\\\":\\\"\\\",\\\"style\\\":{\\\"isLinked\\\":false,\\\"linkedTo\\\":null}},\\\"enableMarkers\\\":null,\\\"lineStyle\\\":null,\\\"markerStyle\\\":null}}\"}},{\"columnId\": \"Measure names\",\"columnProperty\": {\"customProps\": \"{\\\"advancedProperties\\\":{\\\"dataLabels\\\":{\\\"align\\\":\\\"center\\\",\\\"backgroundColor\\\":\\\"\\\",\\\"borderColor\\\":\\\"\\\",\\\"borderWidth\\\":\\\"1\\\",\\\"filter\\\":null,\\\"maxCharacters\\\":\\\"\\\",\\\"style\\\":{\\\"isLinked\\\":false,\\\"linkedTo\\\":null}},\\\"enableMarkers\\\":null,\\\"lineStyle\\\":null,\\\"markerStyle\\\":null}}\"}},{\"columnId\": \"Measure values\",\"columnProperty\": {\"customProps\": \"{\\\"advancedProperties\\\":{\\\"dataLabels\\\":{\\\"align\\\":\\\"center\\\",\\\"backgroundColor\\\":\\\"\\\",\\\"borderColor\\\":\\\"\\\",\\\"borderWidth\\\":\\\"1\\\",\\\"filter\\\":null,\\\"maxCharacters\\\":\\\"\\\",\\\"style\\\":{\\\"isLinked\\\":false,\\\"linkedTo\\\":null}},\\\"enableMarkers\\\":null,\\\"lineStyle\\\":null,\\\"markerStyle\\\":null}}\"}}],\"axisProperties\": [{\"id\": \"8c3a8729-8fa0-4de0-9b0a-b2f27062f1e4\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total inventory\"],\"isOpposite\": false,\"customProps\": \"{\\\"advancedProperties\\\":{\\\"axisSettings\\\":{\\\"visible\\\":true,\\\"axisName\\\":{\\\"isLinked\\\":false,\\\"isAxisNameVisible\\\":true}},\\\"labels\\\":{\\\"isLinked\\\":false,\\\"enabled\\\":true,\\\"maxCharacters\\\":\\\"\\\"},\\\"ticks\\\":{\\\"showTicks\\\":false,\\\"tickWidth\\\":\\\"1\\\",\\\"tickLength\\\":\\\"5\\\",\\\"tickColor\\\":\\\"#5E5E5E\\\"}}}\"}},{\"id\": \"1308383a-8351-4874-a95a-61499d165535\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total revenue\"],\"isOpposite\": true,\"customProps\": \"{\\\"advancedProperties\\\":{\\\"axisSettings\\\":{\\\"visible\\\":true,\\\"axisName\\\":{\\\"isLinked\\\":false,\\\"isAxisNameVisible\\\":true}},\\\"labels\\\":{\\\"isLinked\\\":false,\\\"enabled\\\":true,\\\"maxCharacters\\\":\\\"\\\"},\\\"ticks\\\":{\\\"showTicks\\\":false,\\\"tickWidth\\\":\\\"1\\\",\\\"tickLength\\\":\\\"5\\\",\\\"tickColor\\\":\\\"#5E5E5E\\\"}}}\"}},{\"id\": \"a7e40555-bdb9-4dd8-8374-b63947f69018\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"TYPE\",\"Product\"],\"customProps\": \"{\\\"advancedProperties\\\":{\\\"axisSettings\\\":{\\\"visible\\\":true,\\\"axisName\\\":{\\\"isLinked\\\":false,\\\"isAxisNameVisible\\\":true}},\\\"labels\\\":{\\\"isLinked\\\":false,\\\"enabled\\\":true,\\\"maxCharacters\\\":\\\"\\\"},\\\"ticks\\\":{\\\"showTicks\\\":false,\\\"tickWidth\\\":\\\"1\\\",\\\"tickLength\\\":\\\"5\\\",\\\"tickColor\\\":\\\"#5E5E5E\\\"}}}\"}}]}"
+      display_mode: CHART_MODE
+    viz_guid: 8d9ad162-4b1e-4a5e-9dab-408f576c0746
   - id: Viz_14
     answer:
       name: Booking date grain
@@ -784,82 +754,6 @@ liveboard:
     viz_guid: 0db49a79-8f44-42da-8d57-71bdd8ce42c1
   - id: Viz_15
     answer:
-      name: Total sales by Monthly date
-      tables:
-      - id: (Sample) Retail - Apparel
-        name: (Sample) Retail - Apparel
-        fqn: cd252e5c-b552-49a8-821d-3eadaa049cca
-      search_query: "[sales] [date].monthly"
-      answer_columns:
-      - name: Month(date)
-      - name: Total sales
-      table:
-        table_columns:
-        - column_id: Month(date)
-          show_headline: false
-        - column_id: Total sales
-          show_headline: false
-        ordered_column_ids:
-        - Month(date)
-        - Total sales
-        client_state: ""
-        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
-      chart:
-        type: KPI
-        chart_columns:
-        - column_id: Month(date)
-        - column_id: Total sales
-        axis_configs:
-        - x:
-          - Month(date)
-          "y":
-          - Total sales
-        client_state: ""
-        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {\"pivotSummariesState\": {}},\"kpiDisplayProperties\": {\"showChange\": true,\"showChangeAs\": \"PERCENT\",\"changeInterpretation\": \"UPWARD_IS_GOOD\"}},\"columnProperties\": [{\"columnId\": \"Month(date)\",\"columnProperty\": {\"kpiColumnProperties\": {\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"Total sales\",\"columnProperty\": {\"kpiColumnProperties\": {\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"6e7f2816-26fc-4348-9f4d-70afa0268d78\",\"columnProperty\": {\"kpiColumnProperties\": {\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"af84120a-f3d6-4541-951a-038abe6b04c7\",\"columnProperty\": {\"kpiColumnProperties\": {\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}}],\"axisProperties\": [{\"id\": \"dbfbb475-fc99-4efc-a830-6b3b816af278\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total sales\"],\"isOpposite\": false}},{\"id\": \"b4a4e34a-c36a-4c84-9993-ade89fa9686e\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Month(date)\"]}}],\"systemSeriesColors\": [{\"serieName\": \"Total sales\",\"color\": \"#2E75F0\"}]}"
-      display_mode: CHART_MODE
-    viz_guid: 017fa2de-66b9-4e87-ad36-6deaa254876d
-  - id: Viz_16
-    answer:
-      name: "Daily date, Total sales"
-      tables:
-      - id: (Sample) Retail - Apparel
-        name: (Sample) Retail - Apparel
-        fqn: cd252e5c-b552-49a8-821d-3eadaa049cca
-      search_query: "[sales] [date].daily"
-      answer_columns:
-      - name: Day(date)
-      - name: Total sales
-      table:
-        table_columns:
-        - column_id: Day(date)
-          show_headline: false
-        - column_id: Total sales
-          show_headline: false
-        ordered_column_ids:
-        - Day(date)
-        - Total sales
-        client_state: ""
-        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
-      chart:
-        type: MUZE_STUDIO
-        chart_columns:
-        - column_id: Day(date)
-        - column_id: Total sales
-        client_state: ""
-        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {\"pivotSummariesState\": {}}},\"columnProperties\": [{\"columnId\": \"Total sales\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"abbreviatedPreviousDate\": \"\",\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"4c07ed8b-a2cb-4365-b6da-fadca4d2e255\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"abbreviatedPreviousDate\": \"\",\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"8109454e-fbc3-4193-993e-1123c22d2322\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"abbreviatedPreviousDate\": \"\",\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}}],\"axisProperties\": [{\"id\": \"ec2a558b-a110-488c-8bcd-f8e0b8284e4c\",\"properties\": {\"axisType\": \"X\"}}],\"systemSeriesColors\": [{\"serieName\": \"Total sales\",\"color\": \"#2E75F0\"}]}"
-        custom_chart_config:
-        - key: basic
-          dimensions:
-          - key: fields
-            columns:
-            - Day(date)
-            - Total sales
-            mode: COLUMN_DRIVEN
-        custom_visual_props: "{\"clientState\":\"{\\\"version\\\":1,\\\"playground\\\":{\\\"version\\\":\\\"v1\\\",\\\"code\\\":{\\\"jsCodeBase64\\\":\\\"Ly8g4pSA4pSAIEluaXQg4pSA4pSACmNvbnN0IHsgbXV6ZSwgZ2V0RGF0YUZyb21TZWFyY2hRdWVyeSwgZXZlbnRzIH0gPSB2aXo7CmNvbnN0IHsgRGF0YU1vZGVsIH0gPSBtdXplOwoKLy8g4pSA4pSAIENvbHVtbiBOYW1lcyAoZW5zdXJlIHRoZXNlIEVYQUNUTFkgbWF0Y2ggcXVlcnkgdG9rZW5zKSDilIDilIAKY29uc3QgREFURV9GSUVMRCA9ICdEYXkoZGF0ZSknOwpjb25zdCBTQUxFU19GSUVMRCA9ICdUb3RhbCBzYWxlcyc7Cgp0cnkgewogIC8vIOKUgOKUgCBMb2FkIGRhdGEg4pSA4pSACiAgY29uc3QgcXVlcnlEYXRhID0gYXdhaXQgZ2V0RGF0YUZyb21TZWFyY2hRdWVyeSgpOwogIGNvbnNvbGUubG9nKCdRdWVyeSBEYXRhOicsIHF1ZXJ5RGF0YSk7Cgpjb25zdCBkbSA9IHF1ZXJ5RGF0YTsgCgogIC8vIOKUgOKUgCBDaGFydCBjb250YWluZXIg4pSA4pSACiAgY29uc3QgY2hhcnRFbCA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdjaGFydCcpOwoKICBpZiAoIWNoYXJ0RWwpIHsKICAgIHRocm93IG5ldyBFcnJvcignQ2hhcnQgY29udGFpbmVyICNjaGFydCBub3QgZm91bmQnKTsKICB9CgogIGNvbnN0IHdpZHRoID0gY2hhcnRFbC5jbGllbnRXaWR0aCB8fCA4MDA7CiAgY29uc3QgaGVpZ2h0ID0gY2hhcnRFbC5jbGllbnRIZWlnaHQgfHwgNDAwOwoKICAvLyDilIDilIAgQ2hhcnQgY29uZmlnIOKUgOKUgAogIGNvbnN0IGNoYXJ0Q29uZmlnID0gewogICAgbGVnZW5kOiB7IHNob3c6IGZhbHNlIH0sCiAgICBheGVzOiB7CiAgICAgIHg6IHsKICAgICAgICBzaG93QXhpc05hbWU6IHRydWUsCiAgICAgICAgbmFtZTogJ0RhdGUnLAogICAgICAgIGxhYmVsczogeyByb3RhdGlvbjogLTQ1IH0KICAgICAgfSwKICAgICAgeTogewogICAgICAgIHNob3dBeGlzTmFtZTogdHJ1ZSwKICAgICAgICBuYW1lOiAnVG90YWwgc2FsZXMnLAogICAgICAgIHRpY2tGb3JtYXQ6ICh2YWwpID0+IHsKICAgICAgICAgIGNvbnN0IG51bSA9IHR5cGVvZiB2YWwgPT09ICdvYmplY3QnID8gdmFsLnJhd1ZhbHVlIDogdmFsOwogICAgICAgICAgaWYgKG51bSA+PSAxMDAwKSByZXR1cm4gYCQkeyhudW0gLyAxMDAwKS50b0ZpeGVkKDApfUtgOwogICAgICAgICAgcmV0dXJuIGAkJHtudW19YDsKICAgICAgICB9CiAgICAgIH0KICAgIH0sCiAgICBncmlkTGluZXM6IHsKICAgICAgeTogeyBzaG93OiB0cnVlIH0sCiAgICAgIHg6IHsgc2hvdzogZmFsc2UgfQogICAgfQogIH07CgogIC8vIOKUgOKUgCBMYXllcnMg4pSA4pSACiAgY29uc3QgbGluZUxheWVyID0gWwogICAgewogICAgICBtYXJrOiAnbGluZScsCiAgICAgIGVuY29kaW5nOiB7CiAgICAgICAgY29sb3I6IHsgdmFsdWU6ICgpID0+ICcjNGY0NmU1JyB9CiAgICAgIH0KICAgIH0sCiAgICB7CiAgICAgIG1hcms6ICdwb2ludCcsCiAgICAgIGVuY29kaW5nOiB7CiAgICAgICAgY29sb3I6IHsgdmFsdWU6ICgpID0+ICcjNGY0NmU1JyB9LAogICAgICAgIHNpemU6IHsgdmFsdWU6ICgpID0+IDAuMDUgfSwKICAgICAgICBvcGFjaXR5OiB7IHZhbHVlOiAoKSA9PiAxIH0KICAgICAgfQogICAgfQogIF07CgogIGNvbnN0IGJhckxheWVyID0gWwogICAgewogICAgICBtYXJrOiAnYmFyJywKICAgICAgZW5jb2Rpbmc6IHsKICAgICAgICBjb2xvcjogeyB2YWx1ZTogKCkgPT4gJyM0ZjQ2ZTUnIH0sCiAgICAgICAgb3BhY2l0eTogeyB2YWx1ZTogKCkgPT4gMC44NSB9CiAgICAgIH0KICAgIH0KICBdOwoKICAvLyDilIDilIAgQ3JlYXRlIGNhbnZhcyDilIDilIAKICBjb25zdCBjYW52YXMgPSBtdXplLmNhbnZhcygpOwoKICBsZXQgY3VycmVudE1hcmsgPSAnbGluZSc7CgogIGNhbnZhcwogICAgLmRhdGEoZG0pCiAgICAucm93cyhbU0FMRVNfRklFTERdKQogICAgLmNvbHVtbnMoW0RBVEVfRklFTERdKQogICAgLmxheWVycyhsaW5lTGF5ZXIpCiAgICAuY29uZmlnKGNoYXJ0Q29uZmlnKQogICAgLnRpdGxlKCdUb3RhbCBTYWxlcyBieSBEYXknLCB7IGFsaWduOiAnbGVmdCcgfSkKICAgIC53aWR0aCh3aWR0aCkKICAgIC5oZWlnaHQoaGVpZ2h0KQogICAgLm1vdW50KCcjY2hhcnQnKTsKCiAgLy8g4pSA4pSAIENoYXJ0IFN3aXRjaGVyIOKUgOKUgAogIGNvbnN0IGJ0bkxpbmUgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnYnRuLWxpbmUnKTsKICBjb25zdCBidG5CYXIgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnYnRuLWJhcicpOwoKICBmdW5jdGlvbiBzd2l0Y2hDaGFydChtYXJrKSB7CiAgICBpZiAoY3VycmVudE1hcmsgPT09IG1hcmspIHJldHVybjsKICAgIGN1cnJlbnRNYXJrID0gbWFyazsKCiAgICBpZiAobWFyayA9PT0gJ2xpbmUnKSB7CiAgICAgIGJ0bkxpbmU/LmNsYXNzTGlzdC5hZGQoJ2FjdGl2ZScpOwogICAgICBidG5CYXI/LmNsYXNzTGlzdC5yZW1vdmUoJ2FjdGl2ZScpOwogICAgICBjYW52YXMubGF5ZXJzKGxpbmVMYXllcik7CiAgICB9IGVsc2UgewogICAgICBidG5CYXI/LmNsYXNzTGlzdC5hZGQoJ2FjdGl2ZScpOwogICAgICBidG5MaW5lPy5jbGFzc0xpc3QucmVtb3ZlKCdhY3RpdmUnKTsKICAgICAgY2FudmFzLmxheWVycyhiYXJMYXllcik7CiAgICB9CiAgfQoKICAvLyBTYWZlIGV2ZW50IGJpbmRpbmcKICBpZiAoYnRuTGluZSAmJiBidG5CYXIpIHsKICAgIGJ0bkxpbmUuYWRkRXZlbnRMaXN0ZW5lcignY2xpY2snLCAoKSA9PiBzd2l0Y2hDaGFydCgnbGluZScpKTsKICAgIGJ0bkJhci5hZGRFdmVudExpc3RlbmVyKCdjbGljaycsICgpID0+IHN3aXRjaENoYXJ0KCdiYXInKSk7CiAgfQoKICAvLyDilIDilIAg4pyFIElNUE9SVEFOVDogRW1pdCByZW5kZXIgY29tcGxldGUgQUZURVIgcmVuZGVyIOKUgOKUgAogIHJlcXVlc3RBbmltYXRpb25GcmFtZSgoKSA9PiB7CiAgICBldmVudHMuZW1pdFJlbmRlckNvbXBsZXRlZEV2ZW50KCk7CiAgfSk7Cgp9IGNhdGNoIChlcnIpIHsKICBjb25zb2xlLmVycm9yKCdDaGFydCBFcnJvcjonLCBlcnIpOwoKICAvLyBFdmVuIG9uIGVycm9yLCBlbWl0IGV2ZW50IHRvIGF2b2lkIHRpbWVvdXQKICBldmVudHMuZW1pdFJlbmRlckNvbXBsZXRlZEV2ZW50KCk7Cn0\\u003d\\\",\\\"cssCodeBase64\\\":\\\"KiB7IGJveC1zaXppbmc6IGJvcmRlci1ib3g7IG1hcmdpbjogMDsgcGFkZGluZzogMDsgfQoKYm9keSB7CiAgZm9udC1mYW1pbHk6IC1hcHBsZS1zeXN0ZW0sIEJsaW5rTWFjU3lzdGVtRm9udCwgJ1NlZ29lIFVJJywgc2Fucy1zZXJpZjsKICBiYWNrZ3JvdW5kOiAjZjVmNmZhOwp9CgojYXBwIHsKICBkaXNwbGF5OiBmbGV4OwogIGZsZXgtZGlyZWN0aW9uOiBjb2x1bW47CiAgaGVpZ2h0OiAxMDB2aDsKICBwYWRkaW5nOiAxNnB4OwogIGdhcDogMTJweDsKfQoKI3N3aXRjaGVyIHsKICBkaXNwbGF5OiBmbGV4OwogIGdhcDogOHB4OwogIGFsaWduLWl0ZW1zOiBjZW50ZXI7Cn0KCi5jaGFydC1idG4gewogIGRpc3BsYXk6IGlubGluZS1mbGV4OwogIGFsaWduLWl0ZW1zOiBjZW50ZXI7CiAgZ2FwOiA2cHg7CiAgcGFkZGluZzogN3B4IDE4cHg7CiAgYm9yZGVyOiAxLjVweCBzb2xpZCAjZDBkNWRkOwogIGJvcmRlci1yYWRpdXM6IDhweDsKICBiYWNrZ3JvdW5kOiAjZmZmZmZmOwogIGNvbG9yOiAjMzQ0MDU0OwogIGZvbnQtc2l6ZTogMTRweDsKICBmb250LXdlaWdodDogNTAwOwogIGN1cnNvcjogcG9pbnRlcjsKICB0cmFuc2l0aW9uOiBhbGwgMC4xOHMgZWFzZTsKfQoKLmNoYXJ0LWJ0bjpob3ZlciB7CiAgYmFja2dyb3VuZDogI2YwZjRmZjsKICBib3JkZXItY29sb3I6ICM0YTZjZjc7CiAgY29sb3I6ICM0YTZjZjc7Cn0KCi5jaGFydC1idG4uYWN0aXZlIHsKICBiYWNrZ3JvdW5kOiAjNGE2Y2Y3OwogIGJvcmRlci1jb2xvcjogIzRhNmNmNzsKICBjb2xvcjogI2ZmZmZmZjsKICBib3gtc2hhZG93OiAwIDJweCA4cHggcmdiYSg3NCwgMTA4LCAyNDcsIDAuMyk7Cn0KCiNjaGFydCB7CiAgZmxleDogMTsKICBiYWNrZ3JvdW5kOiAjZmZmZmZmOwogIGJvcmRlci1yYWRpdXM6IDEycHg7CiAgYm94LXNoYWRvdzogMCAxcHggNHB4IHJnYmEoMCwwLDAsMC4wOCk7CiAgb3ZlcmZsb3c6IGhpZGRlbjsKfQ\\u003d\\u003d\\\",\\\"htmlCodeBase64\\\":\\\"PGRpdiBpZD0iYXBwIj4KICA8ZGl2IGlkPSJzd2l0Y2hlciI+CiAgICA8YnV0dG9uIGlkPSJidG4tbGluZSIgY2xhc3M9ImNoYXJ0LWJ0biBhY3RpdmUiIG9uY2xpY2s9InN3aXRjaENoYXJ0KCdsaW5lJykiPgogICAgICDwn5OIIExpbmUKICAgIDwvYnV0dG9uPgogICAgPGJ1dHRvbiBpZD0iYnRuLWJhciIgY2xhc3M9ImNoYXJ0LWJ0biIgb25jbGljaz0ic3dpdGNoQ2hhcnQoJ2JhcicpIj4KICAgICAg8J+TiiBCYXIKICAgIDwvYnV0dG9uPgogIDwvZGl2PgogIDxkaXYgaWQ9ImNoYXJ0Ij48L2Rpdj4KPC9kaXY+\\\"},\\\"splitSizes\\\":[55,45],\\\"editorConsoleSplitSizes\\\":[70,30]}}\",\"axisVisualProps\":{},\"columnVisualProps\":{},\"dataLabelVisualProps\":{},\"tooltipVisualProps\":{},\"legendVisualProps\":{},\"displayVisualProps\":{}}"
-      display_mode: CHART_MODE
-    viz_guid: 8b3211ad-2d84-4bc9-bcf2-ed629afdaf8d
-  - id: Viz_17
-    answer:
       name: donut
       tables:
       - id: (Sample) Retail - Apparel
@@ -899,13 +793,56 @@ liveboard:
       display_mode: CHART_MODE
       dynamic_name: donut
     viz_guid: 5d3dc8af-1686-47bd-af0a-de34c77949d8
-  - id: Viz_18
-    viz_guid: e6bf6e59-c56e-4b6b-bd2e-fcc85d3bfe8c
-    ai_tile:
-      target_agent: insight_code_runner
-      analysis_code: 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
-      template_id: text_long_form
-  - id: Viz_19
+  - id: Viz_16
+    answer:
+      name: Total sales by region
+      tables:
+      - id: (Sample) Retail - Apparel
+        name: (Sample) Retail - Apparel
+        fqn: cd252e5c-b552-49a8-821d-3eadaa049cca
+      search_query: "by [region] count [item type]"
+      answer_columns:
+      - name: Number of item type
+      - name: region
+      table:
+        table_columns:
+        - column_id: Number of item type
+          show_headline: false
+        - column_id: region
+          show_headline: false
+        ordered_column_ids:
+        - region
+        - Number of item type
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: BAR
+        chart_columns:
+        - column_id: Number of item type
+        - column_id: region
+        axis_configs:
+        - x:
+          - region
+          "y":
+          - Number of item type
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {\"stackedAsPercentFormat\": {\"category\": \"PERCENTAGE\",\"percentageFormatConfig\": {\"decimals\": 2.0,\"removeTrailingZeroes\": false},\"isCategoryEditable\": false},\"customProps\": \"{\\\"tileType\\\":null,\\\"advancedProperties\\\":{\\\"tooltip\\\":{\\\"enabled\\\":true,\\\"borderWidth\\\":\\\"1\\\",\\\"opacity\\\":\\\"\\\",\\\"label\\\":{},\\\"value\\\":{}},\\\"regression\\\":{\\\"lineWidth\\\":\\\"\\\"},\\\"gridlines\\\":{\\\"xAxis\\\":{},\\\"yAxis\\\":{}},\\\"answerLevelSettings\\\":{\\\"chart\\\":{\\\"backgroundStyle\\\":null},\\\"plotArea\\\":{\\\"backgroundStyle\\\":null},\\\"borderColor\\\":\\\"\\\",\\\"borderWidth\\\":\\\"\\\",\\\"connectingLines\\\":false},\\\"stackLabelStyles\\\":{\\\"align\\\":\\\"center\\\",\\\"backgroundColor\\\":\\\"\\\",\\\"borderColor\\\":\\\"\\\",\\\"borderWidth\\\":\\\"1\\\",\\\"maxCharacters\\\":\\\"\\\",\\\"style\\\":{}}},\\\"showLabel\\\":true,\\\"showComparison\\\":true,\\\"showSparkline\\\":true,\\\"showAnalyseChangeCta\\\":true,\\\"showAnomalies\\\":null,\\\"customCompare\\\":null}\",\"pivotSummariesState\": {}},\"kpiDisplayProperties\": {\"showChange\": true,\"showChangeAs\": \"PERCENT\",\"changeInterpretation\": \"UPWARD_IS_GOOD\",\"linkChangeColorsWithAnomaly\": true}},\"columnProperties\": [{\"columnId\": \"Measure names\",\"columnProperty\": {\"customProps\": \"{\\\"advancedProperties\\\":{\\\"dataLabels\\\":{\\\"align\\\":\\\"center\\\",\\\"backgroundColor\\\":\\\"\\\",\\\"borderColor\\\":\\\"\\\",\\\"borderWidth\\\":\\\"1\\\",\\\"filter\\\":null,\\\"maxCharacters\\\":\\\"\\\",\\\"style\\\":{\\\"isLinked\\\":false,\\\"linkedTo\\\":null}},\\\"enableMarkers\\\":null,\\\"lineStyle\\\":null,\\\"markerStyle\\\":null}}\",\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"abbreviatedPreviousDate\": \"\",\"handleNullData\": \"ZERO\",\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": false,\"showPreviousDateLabel\": false,\"showPreviousValue\": false}}},{\"columnId\": \"Measure values\",\"columnProperty\": {\"customProps\": \"{\\\"advancedProperties\\\":{\\\"dataLabels\\\":{\\\"align\\\":\\\"center\\\",\\\"backgroundColor\\\":\\\"\\\",\\\"borderColor\\\":\\\"\\\",\\\"borderWidth\\\":\\\"1\\\",\\\"filter\\\":null,\\\"maxCharacters\\\":\\\"\\\",\\\"style\\\":{\\\"isLinked\\\":false,\\\"linkedTo\\\":null}},\\\"enableMarkers\\\":null,\\\"lineStyle\\\":null,\\\"markerStyle\\\":null}}\",\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"abbreviatedPreviousDate\": \"\",\"handleNullData\": \"ZERO\",\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": false,\"showPreviousDateLabel\": false,\"showPreviousValue\": false}}},{\"columnId\": \"region\",\"columnProperty\": {\"customProps\": \"{\\\"advancedProperties\\\":{\\\"dataLabels\\\":{\\\"align\\\":\\\"center\\\",\\\"backgroundColor\\\":\\\"\\\",\\\"borderColor\\\":\\\"\\\",\\\"borderWidth\\\":\\\"1\\\",\\\"filter\\\":null,\\\"maxCharacters\\\":\\\"\\\",\\\"style\\\":{\\\"isLinked\\\":false,\\\"linkedTo\\\":null}},\\\"enableMarkers\\\":null,\\\"lineStyle\\\":null,\\\"markerStyle\\\":null}}\",\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"abbreviatedPreviousDate\": \"\",\"handleNullData\": \"ZERO\",\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": false,\"showPreviousDateLabel\": false,\"showPreviousValue\": false}}},{\"columnId\": \"Number of item type\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}}],\"axisProperties\": [{\"id\": \"7904d289-0ea0-4e65-bff3-c7125f0ef899\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Number of item type\"],\"isOpposite\": false}},{\"id\": \"8919be16-759e-4b8f-a9fc-1c9236dc02b9\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"region\"]}}],\"seriesColors\": [{\"serieName\": \"76b343bd-6026-4fd1-9927-a971bf9a27f1\",\"color\": \"#56D3A8\"}],\"systemSeriesColors\": [{\"serieName\": \"76b343bd-6026-4fd1-9927-a971bf9a27f1\",\"color\": \"#56D3A8\"},{\"serieName\": \"be1040a3-25ff-4d38-811e-3783cb0ed0db\",\"color\": \"#2E75F0\"},{\"serieName\": \"Number of item type\",\"color\": \"#2E75F0\"}]}"
+      display_mode: CHART_MODE
+    viz_guid: ba566076-885d-4969-9154-ea5f444ed988
+    action_object_associations:
+    - action_name: Export Raw Data
+      context: NONE
+      enabled: false
+    - action_name: deeplink
+      context: NONE
+      enabled: false
+    - action_name: show details
+      context: CONTEXT_MENU
+      enabled: true
+    - action_name: trial
+      context: NONE
+      enabled: false
+  - id: Viz_17
     answer:
       name: Total sales by Monthly date
       tables:
@@ -938,106 +875,168 @@ liveboard:
           "y":
           - Total sales
         client_state: ""
-        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"chartSpecific\": {\"pivotSummariesState\": {}}},\"columnProperties\": [{\"columnId\": \"Total sales\",\"columnProperty\": {\"kpiColumnProperties\": {\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"Measure names\",\"columnProperty\": {\"kpiColumnProperties\": {\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"Measure values\",\"columnProperty\": {\"kpiColumnProperties\": {\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"Month(date)\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"324b07b5-8d1c-42ff-ab76-0e808b53709a\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total sales\"],\"isOpposite\": false}},{\"id\": \"8ba2b682-75fb-4bfc-8467-48ef57eb27e1\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Month(date)\"]}}],\"systemSeriesColors\": [{\"serieName\": \"Total sales\",\"color\": \"#2E75F0\"}]}"
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {\"pivotSummariesState\": {}},\"kpiDisplayProperties\": {\"showChange\": true,\"showChangeAs\": \"PERCENT\",\"changeInterpretation\": \"UPWARD_IS_GOOD\"}},\"columnProperties\": [{\"columnId\": \"Month(date)\",\"columnProperty\": {\"kpiColumnProperties\": {\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"Total sales\",\"columnProperty\": {\"kpiColumnProperties\": {\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"6e7f2816-26fc-4348-9f4d-70afa0268d78\",\"columnProperty\": {\"kpiColumnProperties\": {\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"af84120a-f3d6-4541-951a-038abe6b04c7\",\"columnProperty\": {\"kpiColumnProperties\": {\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}}],\"axisProperties\": [{\"id\": \"dbfbb475-fc99-4efc-a830-6b3b816af278\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total sales\"],\"isOpposite\": false}},{\"id\": \"b4a4e34a-c36a-4c84-9993-ade89fa9686e\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Month(date)\"]}}],\"systemSeriesColors\": [{\"serieName\": \"Total sales\",\"color\": \"#2E75F0\"}]}"
       display_mode: CHART_MODE
-    viz_guid: 09643774-eb76-4cf5-94d6-d87325f0a44f
-  - id: Viz_20
+    viz_guid: 017fa2de-66b9-4e87-ad36-6deaa254876d
+  - id: Viz_18
     answer:
-      name: "Total Net Sales, Total Profit Amount, Total Profit Margin, Total Quantity Sold by Sub Category"
+      name: kpi chart for @measure name
+      description: This is KPI chartbsskfslhf sfsf'a sf sfjsfsfsfsfsbfsbf
       tables:
-      - id: Sales Performance
-        name: Sales Performance
-        fqn: 252e23ae-d3b2-4249-a610-595de389aa7b
-      search_query: "[Net Sales] [Profit Amount] [Profit Margin] [Quantity Sold] by [Sub Category]"
+      - id: (Sample) Retail - Apparel
+        name: (Sample) Retail - Apparel
+        fqn: cd252e5c-b552-49a8-821d-3eadaa049cca
+      formulas:
+      - id: formula_measure
+        name: measure
+        expr: "if ( [measure name] = 'sales' ) then [sales] else [quantity purchased] "
+        was_auto_generated: false
+      search_query: "[date].monthly [formula_measure]"
       answer_columns:
-      - name: Sub Category
-      - name: Total Net Sales
-      - name: Total Profit Amount
-      - name: Total Profit Margin
-      - name: Total Quantity Sold
+      - name: Month(date)
+      - name: Total measure
       table:
         table_columns:
-        - column_id: Sub Category
+        - column_id: Month(date)
           show_headline: false
-        - column_id: Total Net Sales
-          show_headline: false
-        - column_id: Total Profit Amount
-          show_headline: false
-        - column_id: Total Profit Margin
-          show_headline: false
-        - column_id: Total Quantity Sold
+        - column_id: Total measure
           show_headline: false
         ordered_column_ids:
-        - Sub Category
-        - Total Net Sales
-        - Total Profit Amount
-        - Total Profit Margin
-        - Total Quantity Sold
+        - Month(date)
+        - Total measure
         client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
       chart:
-        type: ADVANCED_COLUMN
+        type: KPI
         chart_columns:
-        - column_id: Sub Category
-        - column_id: Total Net Sales
-        - column_id: Total Profit Amount
-        - column_id: Total Profit Margin
-        - column_id: Total Quantity Sold
+        - column_id: Month(date)
+        - column_id: Total measure
+        axis_configs:
+        - x:
+          - Month(date)
+          "y":
+          - Total measure
         client_state: ""
-        custom_chart_config:
-        - key: basic
-          dimensions:
-          - key: x-axis
-            axes:
-            - type: FLAT
-              column: Sub Category
-            mode: AXIS_DRIVEN
-          - key: y-axis
-            axes:
-            - type: FLAT
-              column: Total Net Sales
-            - type: FLAT
-              column: Total Profit Amount
-            - type: FLAT
-              column: Total Profit Margin
-            mode: AXIS_DRIVEN
-          - key: slice-with-color
-            mode: AXIS_DRIVEN
-          - key: trellis-by
-            mode: AXIS_DRIVEN
-      display_mode: TABLE_MODE
-    viz_guid: e9096f5b-2560-4267-9aee-697fabc70c33
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {\"pivotSummariesState\": {}},\"kpiDisplayProperties\": {\"showDateLabel\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true,\"showChange\": true,\"showChangeAs\": \"PERCENT\",\"changeInterpretation\": \"UPWARD_IS_GOOD\"}},\"columnProperties\": [{\"columnId\": \"Month(date)\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"abbreviatedPreviousDate\": \"\",\"showSparkline\": true,\"showComparisonDate\": true}}},{\"columnId\": \"Measure names\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"abbreviatedPreviousDate\": \"\",\"showSparkline\": true,\"showComparisonDate\": true}}},{\"columnId\": \"Measure values\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"abbreviatedPreviousDate\": \"\",\"showSparkline\": true,\"showComparisonDate\": true}}},{\"columnId\": \"Total measure\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"abbreviatedPreviousDate\": \"\",\"showSparkline\": true,\"showComparisonDate\": true}}}],\"axisProperties\": [{\"id\": \"9bd415d2-f7c8-49ba-8976-c80e82d316c4\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total measure\"],\"name\": \"quantity purchased\",\"isOpposite\": false,\"dynamicTitle\": \"[${PARAMETER:measure name}]\"}},{\"id\": \"7c294916-d0af-4d83-ab77-07f86577f995\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Month(date)\"]}}],\"systemSeriesColors\": [{\"serieName\": \"Total measure\",\"color\": \"#2E75F0\"}]}"
+      display_mode: CHART_MODE
+      parameters:
+      - id: b46e2db9-272f-4fc6-b95d-abcd67018cb0
+        name: measure name
+        data_type: CHAR
+        default_value: sales
+        list_config:
+          list_choice:
+          - value: sales
+          - value: quantity purchased
+        description: ""
+      dynamic_name: "kpi chart for [${PARAMETER:measure name}]"
+      dynamic_description: This is KPI chartbsskfslhf sfsf'a sf sfjsfsfsfsfsbfsbf
+    viz_guid: e593f41f-41ac-403a-9c76-f938c15a9a75
+  - id: Viz_19
+    answer:
+      name: Total quantity purchased by Monthly date
+      tables:
+      - id: (Sample) Retail - Apparel
+        name: (Sample) Retail - Apparel
+        fqn: cd252e5c-b552-49a8-821d-3eadaa049cca
+      search_query: "[date].monthly [quantity purchased]"
+      answer_columns:
+      - name: Month(date)
+      - name: Total quantity purchased
+      table:
+        table_columns:
+        - column_id: Month(date)
+          show_headline: false
+        - column_id: Total quantity purchased
+          show_headline: false
+        ordered_column_ids:
+        - Month(date)
+        - Total quantity purchased
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Month(date)
+        - column_id: Total quantity purchased
+        axis_configs:
+        - x:
+          - Month(date)
+          "y":
+          - Total quantity purchased
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {\"pivotSummariesState\": {}}},\"columnProperties\": [{\"columnId\": \"Month(date)\",\"columnProperty\": {}},{\"columnId\": \"Measure names\",\"columnProperty\": {}},{\"columnId\": \"Measure values\",\"columnProperty\": {}},{\"columnId\": \"Total quantity purchased\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"0159ff82-4960-44b9-a6f8-92f89f075e15\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total quantity purchased\"],\"isOpposite\": false}},{\"id\": \"0b7f3f96-5ebe-4781-bbf8-b52db3134a04\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Month(date)\"]}}],\"systemSeriesColors\": [{\"serieName\": \"Total quantity purchased\",\"color\": \"#2E75F0\"}]}"
+      display_mode: CHART_MODE
+      dynamic_name: Total quantity purchased by Monthly date
+    viz_guid: b78ca75a-145f-4655-a724-443e1b798de3
+  - id: Viz_20
+    answer:
+      name: Total sales by Monthly date
+      tables:
+      - id: (Sample) Retail - Apparel
+        name: (Sample) Retail - Apparel
+        fqn: cd252e5c-b552-49a8-821d-3eadaa049cca
+      search_query: "[sales] [date].monthly"
+      answer_columns:
+      - name: Month(date)
+      - name: Total sales
+      table:
+        table_columns:
+        - column_id: Month(date)
+          show_headline: false
+        - column_id: Total sales
+          show_headline: false
+        ordered_column_ids:
+        - Month(date)
+        - Total sales
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Month(date)
+        - column_id: Total sales
+        axis_configs:
+        - x:
+          - Month(date)
+          "y":
+          - Total sales
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {\"pivotSummariesState\": {}}},\"columnProperties\": [{\"columnId\": \"Month(date)\",\"columnProperty\": {}},{\"columnId\": \"Total sales\",\"columnProperty\": {}},{\"columnId\": \"Measure names\",\"columnProperty\": {}},{\"columnId\": \"Measure values\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"5630b396-dd1c-440c-bed4-1a5d66df5d60\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total sales\"],\"isOpposite\": false}},{\"id\": \"5e9aecb9-41a8-4d18-89ab-8100593efed6\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Month(date)\"]}}],\"systemSeriesColors\": [{\"serieName\": \"Total sales\",\"color\": \"#2E75F0\"}]}"
+      display_mode: CHART_MODE
+      dynamic_name: Total sales by Monthly date
+    viz_guid: c3d07fa6-c29e-414a-a066-816e1ee59bf1
   groups:
   - id: Group_1
     name: Overview
     visualizations:
-    - Viz_1
-    - Viz_2
-    - Viz_3
+    - Viz_18
+    - Viz_20
+    - Viz_19
     group_guid: 999f7af7-0c2c-462e-b96f-4a67e0b69ad4
   - id: Group_2
     name: Regional analysis
     description: this analysis represents
     visualizations:
-    - Viz_5
-    - Viz_8
-    group_guid: 1bdd659b-40b2-49b3-b561-9a85a74f3322
-  filters:
-  - column:
-    - (Sample) Retail - Apparel::region
-    excluded_visualizations:
-    - Viz_10
+    - Viz_7
     - Viz_13
-    - Viz_16
-    - Viz_17
-    is_mandatory: false
-    is_single_value: false
-    display_name: ""
+    group_guid: 1bdd659b-40b2-49b3-b561-9a85a74f3322
+    filters:
+    - column:
+      - (Sample) Retail - Apparel::item type
+      is_mandatory: false
+      is_single_value: false
+      display_name: ""
+    ordered_chips:
+    - name: (Sample) Retail - Apparel::item type
+      type: FILTER
+  filters:
   - column:
     - (Sample) Retail - Apparel::date
     - case_study_worksheet::Date
     excluded_visualizations:
-    - Viz_9
-    - Viz_10
+    - Viz_4
+    - Viz_3
     - Viz_14
     is_mandatory: false
     date_filter:
@@ -1047,22 +1046,32 @@ liveboard:
         start_date: 03/01/2024
         end_date: 01/01/2026
     display_name: ""
+  - column:
+    - (Sample) Retail - Apparel::region
+    excluded_visualizations:
+    - Viz_3
+    - Viz_9
+    - Viz_11
+    - Viz_15
+    is_mandatory: false
+    is_single_value: false
+    display_name: ""
   layout:
     tabs:
     - name: "<img style=\"width: 40px; height: 30px;\" alt=\"Category Market Overview\" src=\"https://w7.pngwing.com/pngs/866/721/png-transparent-magnifying-glass-market-analysis-market-research-company-analytic-text-service-logo.png\"> <span style=\"color:#FF0000\">Overview</span>"
       description: ""
       tiles:
-      - visualization_id: Viz_18
+      - visualization_id: Viz_12
         x: 0
         "y": 0
         height: 5
         width: 3
-      - visualization_id: Viz_11
+      - visualization_id: Viz_5
         x: 0
         "y": 5
         height: 2
         width: 3
-      - visualization_id: Viz_7
+      - visualization_id: Viz_8
         x: 0
         "y": 7
         height: 2
@@ -1072,17 +1081,17 @@ liveboard:
         "y": 0
         height: 5
         width: 9
-      - visualization_id: Viz_4
+      - visualization_id: Viz_1
         x: 0
         "y": 9
         height: 9
         width: 8
-      - visualization_id: Viz_6
+      - visualization_id: Viz_16
         x: 8
         "y": 5
         height: 9
         width: 4
-      - visualization_id: Viz_12
+      - visualization_id: Viz_2
         x: 0
         "y": 25
         height: 8
@@ -1092,7 +1101,7 @@ liveboard:
         "y": 33
         height: 4
         width: 3
-      - visualization_id: Viz_15
+      - visualization_id: Viz_17
         x: 3
         "y": 33
         height: 4
@@ -1102,7 +1111,7 @@ liveboard:
         "y": 18
         height: 7
         width: 12
-      - visualization_id: Viz_19
+      - visualization_id: Viz_6
         x: 6
         "y": 33
         height: 4
@@ -1111,29 +1120,29 @@ liveboard:
       group_layouts:
       - id: Group_1
         tiles:
-        - visualization_id: Viz_1
+        - visualization_id: Viz_18
           x: 0
           "y": 0
           height: 5
           width: 4
-        - visualization_id: Viz_2
+        - visualization_id: Viz_20
           x: 4
           "y": 0
           height: 5
           width: 4
-        - visualization_id: Viz_3
+        - visualization_id: Viz_19
           x: 8
           "y": 0
           height: 5
           width: 4
       - id: Group_2
         tiles:
-        - visualization_id: Viz_5
+        - visualization_id: Viz_7
           x: 0
           "y": 0
           height: 8
           width: 6
-        - visualization_id: Viz_8
+        - visualization_id: Viz_13
           x: 6
           "y": 0
           height: 8
@@ -1142,11 +1151,11 @@ liveboard:
       - column:
         - (Sample) Retail - Apparel::county
         excluded_visualizations:
-        - Viz_6
-        - Viz_4
-        - Viz_12
+        - Viz_16
+        - Viz_1
+        - Viz_2
         - Viz_14
-        - Viz_15
+        - Viz_17
         is_mandatory: false
         is_single_value: false
         display_name: ""
@@ -1156,32 +1165,32 @@ liveboard:
     - name: Details
       description: ""
       tiles:
-      - visualization_id: Viz_9
+      - visualization_id: Viz_4
         x: 0
         "y": 0
         height: 8
         width: 6
-      - visualization_id: Viz_10
+      - visualization_id: Viz_3
         x: 6
         "y": 0
         height: 8
         width: 6
-      - visualization_id: Viz_13
+      - visualization_id: Viz_9
         x: 0
         "y": 8
         height: 5
         width: 6
-      - visualization_id: Viz_16
+      - visualization_id: Viz_11
         x: 6
         "y": 8
         height: 8
         width: 6
-      - visualization_id: Viz_17
+      - visualization_id: Viz_15
         x: 0
         "y": 13
         height: 8
         width: 6
-      - visualization_id: Viz_20
+      - visualization_id: Viz_10
         x: 0
         "y": 37
         height: 8
@@ -1197,19 +1206,6 @@ liveboard:
     name: midwest
     view_filters:
     - column:
-      - (Sample) Retail - Apparel::region
-      oper: in
-      values:
-      - Midwest
-      applicability:
-        level: LIVEBOARD
-    - column:
-      - (Sample) Retail - Apparel::county
-      oper: in
-      applicability:
-        level: TAB
-        target_id: bc21fd2f-b7aa-473e-bef5-88f6d4b4f85a
-    - column:
       - (Sample) Retail - Apparel::date
       date_filter:
         type: EXACT_DATE_RANGE
@@ -1219,6 +1215,25 @@ liveboard:
           end_date: 01/01/2026
       applicability:
         level: LIVEBOARD
+    - column:
+      - (Sample) Retail - Apparel::item type
+      oper: in
+      applicability:
+        level: GROUP
+        target_id: Group_2
+    - column:
+      - (Sample) Retail - Apparel::county
+      oper: in
+      applicability:
+        level: TAB
+        target_id: bc21fd2f-b7aa-473e-bef5-88f6d4b4f85a
+    - column:
+      - (Sample) Retail - Apparel::region
+      oper: in
+      values:
+      - Midwest
+      applicability:
+        level: LIVEBOARD
     is_public: false
     author:
       username: cheese
@@ -1226,17 +1241,6 @@ liveboard:
   - view_guid: f4ee2490-8e82-4f5d-ba15-0fb1a0c0a804
     name: My view
     view_filters:
-    - column:
-      - (Sample) Retail - Apparel::region
-      oper: in
-      applicability:
-        level: LIVEBOARD
-    - column:
-      - (Sample) Retail - Apparel::county
-      oper: in
-      applicability:
-        level: TAB
-        target_id: bc21fd2f-b7aa-473e-bef5-88f6d4b4f85a
     - column:
       - (Sample) Retail - Apparel::date
       date_filter:
@@ -1248,6 +1252,23 @@ liveboard:
         include_current_period: false
       applicability:
         level: LIVEBOARD
+    - column:
+      - (Sample) Retail - Apparel::item type
+      oper: in
+      applicability:
+        level: GROUP
+        target_id: Group_2
+    - column:
+      - (Sample) Retail - Apparel::county
+      oper: in
+      applicability:
+        level: TAB
+        target_id: bc21fd2f-b7aa-473e-bef5-88f6d4b4f85a
+    - column:
+      - (Sample) Retail - Apparel::region
+      oper: in
+      applicability:
+        level: LIVEBOARD
     is_public: false
     author:
       username: shubham.sonawane
@@ -1256,12 +1277,19 @@ liveboard:
     name: latest data
     view_filters:
     - column:
-      - (Sample) Retail - Apparel::region
-      oper: in
-      values:
-      - Midwest
+      - (Sample) Retail - Apparel::date
+      date_filter:
+        type: THIS_PERIOD
+        oper: =
+        date_period: MONTH
       applicability:
         level: LIVEBOARD
+    - column:
+      - (Sample) Retail - Apparel::item type
+      oper: in
+      applicability:
+        level: GROUP
+        target_id: Group_2
     - column:
       - (Sample) Retail - Apparel::county
       oper: in
@@ -1269,11 +1297,10 @@ liveboard:
         level: TAB
         target_id: bc21fd2f-b7aa-473e-bef5-88f6d4b4f85a
     - column:
-      - (Sample) Retail - Apparel::date
-      date_filter:
-        type: THIS_PERIOD
-        oper: =
-        date_period: MONTH
+      - (Sample) Retail - Apparel::region
+      oper: in
+      values:
+      - Midwest
       applicability:
         level: LIVEBOARD
     is_public: false
@@ -1284,20 +1311,6 @@ liveboard:
     name: new view
     view_filters:
     - column:
-      - (Sample) Retail - Apparel::region
-      oper: in
-      values:
-      - East
-      - Midwest
-      applicability:
-        level: LIVEBOARD
-    - column:
-      - (Sample) Retail - Apparel::county
-      oper: in
-      applicability:
-        level: TAB
-        target_id: bc21fd2f-b7aa-473e-bef5-88f6d4b4f85a
-    - column:
       - (Sample) Retail - Apparel::date
       date_filter:
         type: EXACT_DATE_RANGE
@@ -1305,6 +1318,26 @@ liveboard:
         date_range:
           start_date: 03/01/2024
           end_date: 01/01/2026
+      applicability:
+        level: LIVEBOARD
+    - column:
+      - (Sample) Retail - Apparel::item type
+      oper: in
+      applicability:
+        level: GROUP
+        target_id: Group_2
+    - column:
+      - (Sample) Retail - Apparel::county
+      oper: in
+      applicability:
+        level: TAB
+        target_id: bc21fd2f-b7aa-473e-bef5-88f6d4b4f85a
+    - column:
+      - (Sample) Retail - Apparel::region
+      oper: in
+      values:
+      - East
+      - Midwest
       applicability:
         level: LIVEBOARD
     is_public: false
@@ -1344,7 +1377,7 @@ liveboard:
         value: XL
       - name: is_linked
         value: "false"
-    - object_id: Viz_4
+    - object_id: Viz_1
       style_properties:
       - name: tile_brand_color
         value: TBC_G
@@ -1354,7 +1387,7 @@ liveboard:
         value: XL
       - name: is_linked
         value: "false"
-    - object_id: Viz_1
+    - object_id: Viz_18
       style_properties:
       - name: tile_brand_color
         value: TBC_I
