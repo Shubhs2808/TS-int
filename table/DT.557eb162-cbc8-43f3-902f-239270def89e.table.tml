@@ -1,6 +1,6 @@
 guid: 557eb162-cbc8-43f3-902f-239270def89e
 table:
-  name: D_DATE
+  name: DT
   db: DB_CASESTUDY
   schema: SA_CASESTUDY
   db_table: D_DATE

@@ -7,33 +7,33 @@ model:
   model_tables:
   - name: D_PRODUCT
     fqn: 6c4f76c9-8b43-4f06-ad0e-a59f81d03ff5
-  - name: F_SALES
+  - name: SALES
     fqn: 81365cce-beab-4012-a110-0b80164a9fe3
     joins:
     - with: CUSTOMERS
-      'on': '[F_SALES::CUSTOMER_ID] = [CUSTOMERS::CUSTOMER_ID]'
+      'on': '[SALES::CUSTOMER_ID] = [CUSTOMERS::CUSTOMER_ID]'
       type: INNER
       cardinality: MANY_TO_ONE
-    - with: D_DATE
+    - with: DT
       referencing_join: F_SALES_to_D_DATE
     - with: D_PRODUCT
       referencing_join: F_SALES_to_D_PRODUCTS
     - with: PRODUCT_STATUS1
-      'on': '[F_SALES::PRODUCT_ID] = [PRODUCT_STATUS1::PRODUCT_ID]'
+      'on': '[SALES::PRODUCT_ID] = [PRODUCT_STATUS1::PRODUCT_ID]'
       type: INNER
       cardinality: MANY_TO_ONE
-  - name: F_INVENTORY
+  - name: INVENTORY
     fqn: 77481211-7927-43c7-8d32-ab5c5ab6dced
     joins:
     - with: CUSTOMERS
-      'on': '[F_INVENTORY::CUSTOMER_ID] = [CUSTOMERS::CUSTOMER_ID]'
+      'on': '[INVENTORY::CUSTOMER_ID] = [CUSTOMERS::CUSTOMER_ID]'
       type: INNER
       cardinality: MANY_TO_ONE
-    - with: D_DATE
+    - with: DT
       referencing_join: F_inventory join_to d_date
     - with: D_PRODUCT
       referencing_join: F_INVENTORY_to_D_PRODUCTS
-  - name: D_DATE
+  - name: DT
     fqn: 557eb162-cbc8-43f3-902f-239270def89e
   - name: PRODUCT_STATUS1
     fqn: 4be02467-402c-4186-9dfb-a6683ac1290d
@@ -52,43 +52,43 @@ model:
     expr: 'if ( [Dimension Selector] = ''Product name'' ) then [D_PRODUCT::Product] else [D_PRODUCT::PRODUCT_TYPE] '
   - id: formula_Untitled
     name: Untitled
-    expr: concat ( month ( [D_DATE::DATE]  ) , ' ' , year_name ( [D_DATE::DATE] ) )
+    expr: concat ( month ( [DT::DATE]  ) , ' ' , year_name ( [DT::DATE] ) )
   - id: formula_day_of_week
     name: day_of_week
-    expr: day_of_week ( [D_DATE::DATE] )
+    expr: day_of_week ( [DT::DATE] )
   - id: formula_dayofweek
     name: dayofweek
-    expr: day_of_week ( [D_DATE::DATE] )
+    expr: day_of_week ( [DT::DATE] )
   - id: formula_demo 2
     name: demo 2
     expr: '[D_PRODUCT::UNIT_RETAIL_PRICE_USD] + [b]'
   - id: formula_hour
     name: hour
-    expr: hour_of_day ( [D_DATE::DATE]  )
+    expr: hour_of_day ( [DT::DATE]  )
   - id: formula_hyperlink
     name: hyperlink
     expr: concat ( '<span style="color:#1a0dab;text-decoration:underline;cursor:pointer;">' , [D_PRODUCT::PRODUCT_TYPE] , '</span>' )
   - id: formula_inventory
     name: inventory
-    expr: '[D_PRODUCT::UNIT_COST_USD] * [F_INVENTORY::QUANTITY_PURCHASED]'
+    expr: '[D_PRODUCT::UNIT_COST_USD] * [INVENTORY::QUANTITY_PURCHASED]'
   - id: formula_new date
     name: new date
-    expr: to_string ( [D_DATE::DATE] , "%d-%m-%y" )
+    expr: to_string ( [DT::DATE] , "%d-%m-%y" )
   - id: formula_newfdate
     name: newfdate
-    expr: '[D_DATE::DATE] '
+    expr: '[DT::DATE] '
   - id: formula_percen
     name: percen
     expr: sum ( [formula_Sales] ) / group_aggregate ( sum ( [formula_Sales] ) , { } , { } )
   - id: formula_Sales
     name: Sales
-    expr: '[D_PRODUCT::UNIT_RETAIL_PRICE_USD] * [F_SALES::QUANTITY_SOLD]'
+    expr: '[D_PRODUCT::UNIT_RETAIL_PRICE_USD] * [SALES::QUANTITY_SOLD]'
   - id: formula_test dollar
     name: test dollar
     expr: '''$'''
   - id: formula_trialadd
     name: trialadd
-    expr: '[D_PRODUCT::UNIT_RETAIL_PRICE_USD] * [F_SALES::QUANTITY_SOLD]'
+    expr: '[D_PRODUCT::UNIT_RETAIL_PRICE_USD] * [SALES::QUANTITY_SOLD]'
   columns:
   - name: dayofweek
     formula_id: formula_dayofweek
@@ -230,7 +230,7 @@ model:
       ai_context: Primary product name identifier capturing specific retail items including food and non-food categories for inventory and sales analysis
     data_panel_column_groups: {Attribute group: ''}
   - name: fs_Product Id
-    column_id: F_SALES::PRODUCT_ID
+    column_id: SALES::PRODUCT_ID
     properties:
       column_type: ATTRIBUTE
       index_type: DONT_INDEX
@@ -262,7 +262,7 @@ model:
       ai_context: Product category classification distinguishing between food and non-food items for targeted inventory and marketing strategies
     data_panel_column_groups: {Attribute group: ''}
   - name: Product Id
-    column_id: F_INVENTORY::PRODUCT_ID
+    column_id: INVENTORY::PRODUCT_ID
     properties:
       column_type: ATTRIBUTE
       index_type: DONT_INDEX
@@ -308,7 +308,7 @@ model:
       synonym_type: AUTO_GENERATED
       ai_context: Customer-facing selling price per unit in US dollars determining revenue generation and profit margins
   - name: Quantity Sold
-    column_id: F_SALES::QUANTITY_SOLD
+    column_id: SALES::QUANTITY_SOLD
     properties:
       column_type: MEASURE
       aggregation: SUM
@@ -319,7 +319,7 @@ model:
       synonym_type: AUTO_GENERATED
       ai_context: Number of units sold to customers measuring product demand and market performance
   - name: Date Id
-    column_id: D_DATE::DATE_ID
+    column_id: DT::DATE_ID
     properties:
       column_type: ATTRIBUTE
       index_type: DONT_INDEX
@@ -329,7 +329,7 @@ model:
       synonym_type: AUTO_GENERATED
       ai_context: Numeric date identifier facilitating efficient date-based queries and temporal data analysis operations
   - name: Date
-    column_id: D_DATE::DATE
+    column_id: DT::DATE
     properties:
       column_type: ATTRIBUTE
       index_type: DONT_INDEX
@@ -340,7 +340,7 @@ model:
       synonym_type: AUTO_GENERATED
       ai_context: Transaction date in standard format enabling chronological analysis and time-series business performance tracking
   - name: Is Holiday
-    column_id: D_DATE::IS_HOLIDAY
+    column_id: DT::IS_HOLIDAY
     properties:
       column_type: ATTRIBUTE
       index_type: DONT_INDEX
@@ -350,7 +350,7 @@ model:
       synonym_type: AUTO_GENERATED
       ai_context: Binary indicator identifying holiday periods for analyzing seasonal sales impact and special event performance
   - name: Quantity Purchased
-    column_id: F_INVENTORY::QUANTITY_PURCHASED
+    column_id: INVENTORY::QUANTITY_PURCHASED
     properties:
       column_type: MEASURE
       aggregation: SUM
