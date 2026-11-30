@@ -1014,6 +1014,15 @@ liveboard:
     - Viz_20
     - Viz_19
     group_guid: 999f7af7-0c2c-462e-b96f-4a67e0b69ad4
+    filters:
+    - column:
+      - (Sample) Retail - Apparel::item type
+      is_mandatory: false
+      is_single_value: false
+      display_name: ""
+    ordered_chips:
+    - name: (Sample) Retail - Apparel::item type
+      type: FILTER
   - id: Group_2
     name: Regional analysis
     description: this analysis represents
@@ -1247,6 +1256,12 @@ liveboard:
       - Midwest
       applicability:
         level: LIVEBOARD
+    - column:
+      - (Sample) Retail - Apparel::item type
+      oper: in
+      applicability:
+        level: GROUP
+        target_id: Group_1
     is_public: false
     author:
       username: cheese
@@ -1282,6 +1297,12 @@ liveboard:
       oper: in
       applicability:
         level: LIVEBOARD
+    - column:
+      - (Sample) Retail - Apparel::item type
+      oper: in
+      applicability:
+        level: GROUP
+        target_id: Group_1
     is_public: false
     author:
       username: shubham.sonawane
@@ -1316,6 +1337,12 @@ liveboard:
       - Midwest
       applicability:
         level: LIVEBOARD
+    - column:
+      - (Sample) Retail - Apparel::item type
+      oper: in
+      applicability:
+        level: GROUP
+        target_id: Group_1
     is_public: false
     author:
       username: shubham.sonawane
@@ -1353,6 +1380,12 @@ liveboard:
       - Midwest
       applicability:
         level: LIVEBOARD
+    - column:
+      - (Sample) Retail - Apparel::item type
+      oper: in
+      applicability:
+        level: GROUP
+        target_id: Group_1
     is_public: false
     author:
       username: shubham.sonawane
