@@ -82,7 +82,7 @@ table:
       - CUSTOMERID
     rules:
     - name: Untitled
-      expr: "ts_groups = [DIMCUSTOMER_1::CUSTOMERID] "
+      expr: "ts_username = [DIMCUSTOMER_1::CUSTOMERID] and ts_groups = 'group'"
   properties:
     spotter_config:
       is_spotter_enabled: false

@@ -1,6 +1,6 @@
 guid: ac258d06-6ce8-4c4f-b78e-b3cda7d9e4f0
 liveboard:
-  name: sales liveboard test
+  name: sales liveboard
   visualizations:
   - id: Viz_1
     answer:
@@ -1235,6 +1235,7 @@ liveboard:
             mode: AXIS_DRIVEN
           - key: trellis-by
             mode: AXIS_DRIVEN
+        custom_visual_props: "{\"chartSettingsVersion\":\"1\"}"
         viz_style: "{\"overrides\": {\"legend_properties\": {\"show_legend\": true,\"position\": \"BOTTOM_LEGEND\",\"color_palette\": {\"colors\": [\"#b8d4e8\",\"#8fbad6\",\"#3b6fa0\",\"#2d5a82\",\"#1f4563\",\"#b5d8dc\",\"#8cc4cb\",\"#4a7b8c\",\"#3a6270\",\"#2a4a55\",\"#c2dde5\",\"#96c5d1\",\"#5c8a9e\",\"#4a7080\",\"#385662\",\"#ccdfe4\",\"#a3c8d2\",\"#6b95a8\",\"#567888\",\"#415b68\",\"#d4e3ec\",\"#b0cfdc\",\"#7ba3b8\",\"#628494\",\"#4a6570\",\"#dce8ee\",\"#bddae4\",\"#8bb0c2\",\"#6e8f9e\",\"#52707a\",\"#e4edf2\",\"#c8e0ea\",\"#9bbdcc\",\"#7d9aa8\",\"#5f7a84\",\"#ecf2f5\",\"#d4e6ee\",\"#abcad6\",\"#8ca6b2\",\"#6d848e\"]}},\"data_label_properties\": {\"all_labels\": true},\"display_properties\": {\"gridline_properties\": {\"x_gridline_enabled\": false,\"y_gridline_enabled\": false}},\"axis_properties\": [{\"linked_columns\": [\"Salesamount(date = last year)\",\"Salesamount(date = this year)\"],\"properties\": {\"is_name_visible\": false,\"is_label_visible\": true}}]}}"
       display_mode: CHART_MODE
     viz_guid: 76c664e1-57e6-4362-96ef-9a7a6ef054d6
@@ -1248,7 +1249,7 @@ liveboard:
   - id: Viz_22
     answer:
       name: Monthly Profit Margin This Year
-      description: Profit margin percentage by month.
+      description: Profit margin percentage by month. glksjglkslkgajgsg;sjg;sjdg;sjg;sjg;js;gj;sjg;ja;gj;sjg;sjg;sj;gjs;jg;sjg;sjg;js;gjs;gjs;jg;sjg;sj;gjs;g;sjg;sjg;js;g;sjg;sjg;js;gs;g;aj;gjaj;sgdjg;wj;gjw;jw
       tables:
       - id: Sales Model
         name: Sales Model
@@ -1272,6 +1273,7 @@ liveboard:
         - Month(Date)
         - Profit Margin %
         client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Month(Date)\",\"columnProperty\": {}},{\"columnId\": \"Profit Margin %\",\"columnProperty\": {}}]}"
       chart:
         type: KPI
         chart_columns:
@@ -1283,7 +1285,9 @@ liveboard:
           "y":
           - Profit Margin %
         client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"Month(Date)\",\"columnProperty\": {}},{\"columnId\": \"Profit Margin %\",\"columnProperty\": {}},{\"columnId\": \"Measure names\",\"columnProperty\": {}},{\"columnId\": \"Measure values\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"86aa6846-0ead-435d-8fbf-32b6061d5c03\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Profit Margin %\"],\"isOpposite\": false}},{\"id\": \"42931800-3265-4607-9d1a-229ac4bdc506\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Month(Date)\"]}}],\"systemSeriesColors\": [{\"serieName\": \"Profit Margin %\",\"color\": \"#2E75F0\"}]}"
       display_mode: CHART_MODE
+      dynamic_description: Profit margin percentage by month. glksjglkslkgajgsg;sjg;sjdg;sjg;sjg;js;gj;sjg;ja;gj;sjg;sjg;sj;gjs;jg;sjg;sjg;js;gjs;gjs;jg;sjg;sj;gjs;g;sjg;sjg;js;g;sjg;sjg;js;gs;g;aj;gjaj;sgdjg;wj;gjw;jw
     viz_guid: 2a23821d-082e-40d3-81c3-7a2c577b376c
   - id: Viz_23
     answer:
