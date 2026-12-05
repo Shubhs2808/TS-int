@@ -71,18 +71,6 @@ table:
       column_type: ATTRIBUTE
     db_column_properties:
       data_type: VARCHAR
-  rls_rules:
-    tables:
-    - name: DIMCUSTOMER
-      fqn: 67a291fa-1e4a-4074-947d-4f74fef45d5d
-    table_paths:
-    - id: DIMCUSTOMER_1
-      table: DIMCUSTOMER
-      column:
-      - CUSTOMERID
-    rules:
-    - name: Untitled
-      expr: "ts_username = [DIMCUSTOMER_1::CUSTOMERID] and ts_groups = 'group'"
   properties:
     spotter_config:
       is_spotter_enabled: false

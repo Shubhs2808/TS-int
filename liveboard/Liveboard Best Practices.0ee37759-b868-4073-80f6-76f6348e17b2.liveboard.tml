@@ -1047,6 +1047,16 @@ liveboard:
     group_guid: 72dccffe-8800-48e4-94a8-85588e32bfb0
   filters:
   - column:
+    - (Sample) Retail - Apparel::region
+    excluded_visualizations:
+    - Viz_3
+    - Viz_9
+    - Viz_11
+    - Viz_15
+    is_mandatory: false
+    is_single_value: false
+    display_name: ""
+  - column:
     - (Sample) Retail - Apparel::date
     - case_study_worksheet::Date
     excluded_visualizations:
@@ -1060,16 +1070,6 @@ liveboard:
       date_range:
         start_date: 03/01/2024
         end_date: 01/01/2026
-    display_name: ""
-  - column:
-    - (Sample) Retail - Apparel::region
-    excluded_visualizations:
-    - Viz_3
-    - Viz_9
-    - Viz_11
-    - Viz_15
-    is_mandatory: false
-    is_single_value: false
     display_name: ""
   layout:
     tabs:
@@ -1232,13 +1232,20 @@ liveboard:
       oper: in
       applicability:
         level: GROUP
-        target_id: Group_2
+        target_id: Group_1
     - column:
-      - (Sample) Retail - Apparel::county
+      - (Sample) Retail - Apparel::item type
       oper: in
       applicability:
-        level: TAB
-        target_id: bc21fd2f-b7aa-473e-bef5-88f6d4b4f85a
+        level: GROUP
+        target_id: Group_2
+    - column:
+      - (Sample) Retail - Apparel::region
+      oper: in
+      values:
+      - Midwest
+      applicability:
+        level: LIVEBOARD
     - column:
       - (Sample) Retail - Apparel::date
       date_filter:
@@ -1250,18 +1257,11 @@ liveboard:
       applicability:
         level: LIVEBOARD
     - column:
-      - (Sample) Retail - Apparel::region
-      oper: in
-      values:
-      - Midwest
-      applicability:
-        level: LIVEBOARD
-    - column:
-      - (Sample) Retail - Apparel::item type
+      - (Sample) Retail - Apparel::county
       oper: in
       applicability:
-        level: GROUP
-        target_id: Group_1
+        level: TAB
+        target_id: bc21fd2f-b7aa-473e-bef5-88f6d4b4f85a
     is_public: false
     author:
       username: cheese
@@ -1274,13 +1274,18 @@ liveboard:
       oper: in
       applicability:
         level: GROUP
-        target_id: Group_2
+        target_id: Group_1
     - column:
-      - (Sample) Retail - Apparel::county
+      - (Sample) Retail - Apparel::item type
       oper: in
       applicability:
-        level: TAB
-        target_id: bc21fd2f-b7aa-473e-bef5-88f6d4b4f85a
+        level: GROUP
+        target_id: Group_2
+    - column:
+      - (Sample) Retail - Apparel::region
+      oper: in
+      applicability:
+        level: LIVEBOARD
     - column:
       - (Sample) Retail - Apparel::date
       date_filter:
@@ -1293,16 +1298,11 @@ liveboard:
       applicability:
         level: LIVEBOARD
     - column:
-      - (Sample) Retail - Apparel::region
+      - (Sample) Retail - Apparel::county
       oper: in
       applicability:
-        level: LIVEBOARD
-    - column:
-      - (Sample) Retail - Apparel::item type
-      oper: in
-      applicability:
-        level: GROUP
-        target_id: Group_1
+        level: TAB
+        target_id: bc21fd2f-b7aa-473e-bef5-88f6d4b4f85a
     is_public: false
     author:
       username: shubham.sonawane
@@ -1315,13 +1315,20 @@ liveboard:
       oper: in
       applicability:
         level: GROUP
-        target_id: Group_2
+        target_id: Group_1
     - column:
-      - (Sample) Retail - Apparel::county
+      - (Sample) Retail - Apparel::item type
       oper: in
       applicability:
-        level: TAB
-        target_id: bc21fd2f-b7aa-473e-bef5-88f6d4b4f85a
+        level: GROUP
+        target_id: Group_2
+    - column:
+      - (Sample) Retail - Apparel::region
+      oper: in
+      values:
+      - Midwest
+      applicability:
+        level: LIVEBOARD
     - column:
       - (Sample) Retail - Apparel::date
       date_filter:
@@ -1331,18 +1338,11 @@ liveboard:
       applicability:
         level: LIVEBOARD
     - column:
-      - (Sample) Retail - Apparel::region
-      oper: in
-      values:
-      - Midwest
-      applicability:
-        level: LIVEBOARD
-    - column:
-      - (Sample) Retail - Apparel::item type
+      - (Sample) Retail - Apparel::county
       oper: in
       applicability:
-        level: GROUP
-        target_id: Group_1
+        level: TAB
+        target_id: bc21fd2f-b7aa-473e-bef5-88f6d4b4f85a
     is_public: false
     author:
       username: shubham.sonawane
@@ -1355,13 +1355,21 @@ liveboard:
       oper: in
       applicability:
         level: GROUP
-        target_id: Group_2
+        target_id: Group_1
     - column:
-      - (Sample) Retail - Apparel::county
+      - (Sample) Retail - Apparel::item type
       oper: in
       applicability:
-        level: TAB
-        target_id: bc21fd2f-b7aa-473e-bef5-88f6d4b4f85a
+        level: GROUP
+        target_id: Group_2
+    - column:
+      - (Sample) Retail - Apparel::region
+      oper: in
+      values:
+      - East
+      - Midwest
+      applicability:
+        level: LIVEBOARD
     - column:
       - (Sample) Retail - Apparel::date
       date_filter:
@@ -1373,19 +1381,11 @@ liveboard:
       applicability:
         level: LIVEBOARD
     - column:
-      - (Sample) Retail - Apparel::region
-      oper: in
-      values:
-      - East
-      - Midwest
-      applicability:
-        level: LIVEBOARD
-    - column:
-      - (Sample) Retail - Apparel::item type
+      - (Sample) Retail - Apparel::county
       oper: in
       applicability:
-        level: GROUP
-        target_id: Group_1
+        level: TAB
+        target_id: bc21fd2f-b7aa-473e-bef5-88f6d4b4f85a
     is_public: false
     author:
       username: shubham.sonawane

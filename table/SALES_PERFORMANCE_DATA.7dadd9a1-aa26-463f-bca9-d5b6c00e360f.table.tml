@@ -357,18 +357,6 @@ table:
       column_type: ATTRIBUTE
     db_column_properties:
       data_type: VARCHAR
-  rls_rules:
-    tables:
-    - name: SALES_PERFORMANCE_DATA
-      fqn: 7dadd9a1-aa26-463f-bca9-d5b6c00e360f
-    table_paths:
-    - id: SALES_PERFORMANCE_DATA_1
-      table: SALES_PERFORMANCE_DATA
-      column:
-      - TRANSACTION_ID
-    rules:
-    - name: Untitled
-      expr: "[SALES_PERFORMANCE_DATA_1::TRANSACTION_ID] = ts_var ( varint )"
   properties:
     spotter_config:
       is_spotter_enabled: false
