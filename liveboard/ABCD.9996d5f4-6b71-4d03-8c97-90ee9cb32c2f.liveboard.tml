@@ -1,0 +1,100 @@
+guid: 9996d5f4-6b71-4d03-8c97-90ee9cb32c2f
+liveboard:
+  name: ABCD
+  visualizations:
+  - id: Viz_1
+    answer:
+      name: "Total Quantity Sold, Total Sales by dayofweek"
+      tables:
+      - id: case_study_worksheet
+        name: case_study_worksheet
+        fqn: 7e675e2f-93a5-4051-9c1e-2d8ed622554b
+      search_query: "[Quantity Sold] [revenue] [dayofweek]"
+      answer_columns:
+      - name: Total Quantity Sold
+      - name: Total revenue
+      - name: dayofweek
+      table:
+        table_columns:
+        - column_id: Total Quantity Sold
+          show_headline: false
+        - column_id: Total revenue
+          show_headline: false
+        - column_id: dayofweek
+          show_headline: false
+        ordered_column_ids:
+        - dayofweek
+        - Total Quantity Sold
+        - Total revenue
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"dayofweek\",\"columnProperty\": {}},{\"columnId\": \"Total Quantity Sold\",\"columnProperty\": {}},{\"columnId\": \"Total revenue\",\"columnProperty\": {}}]}"
+      chart:
+        type: COLUMN
+        chart_columns:
+        - column_id: Total Quantity Sold
+        - column_id: Total revenue
+        - column_id: dayofweek
+        axis_configs:
+        - x:
+          - dayofweek
+          "y":
+          - Total Quantity Sold
+          - Total revenue
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"dayofweek\",\"columnProperty\": {}},{\"columnId\": \"Total Quantity Sold\",\"columnProperty\": {}},{\"columnId\": \"Total revenue\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"76c2bb62-4480-4362-b16b-2afc264d5650\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total Quantity Sold\"],\"isOpposite\": false}},{\"id\": \"4d20a2cd-1fd1-4aac-9efb-bc4af1ac906f\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total revenue\"],\"isOpposite\": true}},{\"id\": \"a16b6816-3cec-4c54-97e5-3844b3b4f42d\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"dayofweek\"]}}]}"
+      display_mode: CHART_MODE
+    viz_guid: 7da9c7c1-e588-4547-8fd4-eb357fe81c75
+  - id: Viz_2
+    answer:
+      name: "Total Quantity Sold, Total Sales by dayofweek"
+      tables:
+      - id: case_study_worksheet
+        name: case_study_worksheet
+        fqn: 7e675e2f-93a5-4051-9c1e-2d8ed622554b
+      search_query: "[revenue] [TYPE] [Quantity Sold]"
+      answer_columns:
+      - name: TYPE
+      - name: Total Quantity Sold
+      - name: Total revenue
+      table:
+        table_columns:
+        - column_id: TYPE
+          show_headline: false
+        - column_id: Total Quantity Sold
+          show_headline: false
+        - column_id: Total revenue
+          show_headline: false
+        ordered_column_ids:
+        - TYPE
+        - Total revenue
+        - Total Quantity Sold
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"TYPE\",\"columnProperty\": {}},{\"columnId\": \"Total revenue\",\"columnProperty\": {}},{\"columnId\": \"Total Quantity Sold\",\"columnProperty\": {}}]}"
+      chart:
+        type: COLUMN
+        chart_columns:
+        - column_id: TYPE
+        - column_id: Total Quantity Sold
+        - column_id: Total revenue
+        axis_configs:
+        - x:
+          - TYPE
+          "y":
+          - Total revenue
+          - Total Quantity Sold
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"TYPE\",\"columnProperty\": {}},{\"columnId\": \"Total revenue\",\"columnProperty\": {}},{\"columnId\": \"Total Quantity Sold\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"7d837889-91a2-41ab-8f12-9173e898b60c\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total revenue\"],\"isOpposite\": false}},{\"id\": \"e9c6c4e5-b1e8-466b-a69f-335239be6223\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total Quantity Sold\"],\"isOpposite\": true}},{\"id\": \"c8a0366f-14e8-440f-b6c6-63d42664c0fd\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"TYPE\"]}}]}"
+      display_mode: CHART_MODE
+    viz_guid: 803d58fa-aafd-4808-a67c-63cb5f66cab7
+  layout:
+    tiles:
+    - visualization_id: Viz_1
+      x: 0
+      "y": 0
+      height: 8
+      width: 6
+    - visualization_id: Viz_2
+      x: 6
+      "y": 0
+      height: 8
+      width: 6

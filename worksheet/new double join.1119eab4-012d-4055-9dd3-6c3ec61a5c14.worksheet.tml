@@ -1,0 +1,74 @@
+guid: 1119eab4-012d-4055-9dd3-6c3ec61a5c14
+model:
+  name: new double join
+  model_tables:
+  - name: FACT_TABLE
+    fqn: e8b8f3be-067c-4940-a43f-fa9d36657e3d
+    joins:
+    - with: DIM_TABLE
+      referencing_join: DIM_TABLE_to_FACT_TABLE
+    - with: DIM_TABLE_1
+      referencing_join: FACT_TABLE_to_DIM_TABLE
+  - name: DIM_TABLE
+    fqn: f1889c3b-efc2-4478-b66c-c08c9ba057d1
+  - name: DIM_TABLE
+    alias: DIM_TABLE_1
+    fqn: f1889c3b-efc2-4478-b66c-c08c9ba057d1
+  columns:
+  - name: Id
+    column_id: FACT_TABLE::ID
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+  - name: Dim1 Id
+    column_id: FACT_TABLE::DIM1_ID
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+  - name: Dim2 Id
+    column_id: FACT_TABLE::DIM2_ID
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+  - name: Value
+    column_id: FACT_TABLE::VALUE
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+  - name: d_Id
+    column_id: DIM_TABLE::ID
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+  - name: d_Dim1
+    column_id: DIM_TABLE::DIM1
+    properties:
+      column_type: ATTRIBUTE
+  - name: d_Dim2
+    column_id: DIM_TABLE::DIM2
+    properties:
+      column_type: ATTRIBUTE
+  - name: d_Id1
+    column_id: DIM_TABLE_1::ID
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+  - name: Dim11
+    column_id: DIM_TABLE_1::DIM1
+    properties:
+      column_type: ATTRIBUTE
+  - name: Dim21
+    column_id: DIM_TABLE_1::DIM2
+    properties:
+      column_type: ATTRIBUTE
+  properties:
+    is_bypass_rls: false
+    join_progressive: true
+    spotter_config:
+      is_spotter_enabled: false

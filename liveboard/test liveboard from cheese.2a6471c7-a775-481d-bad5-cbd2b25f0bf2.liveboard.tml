@@ -1,0 +1,168 @@
+guid: 2a6471c7-a775-481d-bad5-cbd2b25f0bf2
+liveboard:
+  name: test liveboard from cheese
+  visualizations:
+  - id: Viz_1
+    answer:
+      name: 'Total demo 2 '
+      tables:
+      - id: case_study_worksheet
+        name: case_study_worksheet
+        fqn: 7e675e2f-93a5-4051-9c1e-2d8ed622554b
+      search_query: "[demo 2] [dayofweek]"
+      answer_columns:
+      - name: Total demo 2
+      - name: dayofweek
+      table:
+        table_columns:
+        - column_id: Total demo 2
+          show_headline: false
+        - column_id: dayofweek
+          show_headline: false
+        ordered_column_ids:
+        - dayofweek
+        - Total demo 2
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"dayofweek\",\"columnProperty\": {}},{\"columnId\": \"Total demo 2\",\"columnProperty\": {}}]}"
+      chart:
+        type: COLUMN
+        chart_columns:
+        - column_id: Total demo 2
+        - column_id: dayofweek
+        axis_configs:
+        - x:
+          - dayofweek
+          "y":
+          - Total demo 2
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"dayofweek\",\"columnProperty\": {}},{\"columnId\": \"Total demo 2\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"3df9d417-764c-4d6c-8c9b-e9fdde40e9c0\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total demo 2\"],\"isOpposite\": false}},{\"id\": \"b6befe8b-8f11-4639-9006-d712fbfe3076\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"dayofweek\"]}}]}"
+      display_mode: CHART_MODE
+      dynamic_name: 'Total demo 2 '
+    viz_guid: d3346fc2-a056-40d5-8d28-0290a7843d9c
+  - id: Viz_2
+    answer:
+      name: Total Sales by Product Name
+      tables:
+      - id: case_study_worksheet
+        name: case_study_worksheet
+        fqn: 7e675e2f-93a5-4051-9c1e-2d8ed622554b
+      search_query: "[Product] [revenue]"
+      answer_columns:
+      - name: Product
+      - name: Total revenue
+      table:
+        table_columns:
+        - column_id: Product
+          show_headline: false
+        - column_id: Total revenue
+          show_headline: false
+        ordered_column_ids:
+        - Product
+        - Total revenue
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Product\",\"columnProperty\": {}},{\"columnId\": \"Total revenue\",\"columnProperty\": {}}]}"
+      chart:
+        type: COLUMN
+        chart_columns:
+        - column_id: Product
+        - column_id: Total revenue
+        axis_configs:
+        - x:
+          - Product
+          "y":
+          - Total revenue
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"},\"kpiDisplayProperties\": {\"showDateLabel\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true,\"showChange\": true,\"showChangeAs\": \"PERCENT\",\"changeInterpretation\": \"UPWARD_IS_GOOD\"}},\"columnProperties\": [{\"columnId\": \"Product\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"showSparkline\": true,\"showComparisonDate\": true}}},{\"columnId\": \"Total revenue\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"showSparkline\": true,\"showComparisonDate\": true}}}],\"axisProperties\": [{\"id\": \"708f57ea-47d3-4103-b449-28ae18fdbc4f\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total revenue\"],\"isOpposite\": false}},{\"id\": \"7933bb7c-3d70-4c15-aaa6-de62fd56b1cf\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Product\"]}}],\"systemSeriesColors\": [{\"serieName\": \"Total revenue\",\"color\": \"#2E75F0\"}]}"
+      display_mode: CHART_MODE
+    viz_guid: d6e9c981-b01c-4235-bdf3-2449eab19b59
+  filters:
+  - column:
+    - Date
+    is_mandatory: false
+    date_filter:
+      type: TODAY
+      oper: =
+    display_name: ""
+  layout:
+    tabs:
+    - name: Tab 1
+      description: ""
+      tiles:
+      - visualization_id: Viz_1
+        x: 0
+        "y": 0
+        height: 8
+        width: 6
+      - visualization_id: Viz_2
+        x: 6
+        "y": 0
+        height: 8
+        width: 6
+      id: feaf11f6-98d4-4dc6-ac06-6559b24c0960
+    - name: Tab 2
+      description: ""
+      id: b818ddac-f6fe-44a8-834a-372fb70684e9
+  parameter_overrides:
+  - key: 028dc081-a901-46ee-bebd-4ad5cbc92909
+    value:
+      name: case_study_worksheet::b
+  ordered_chips:
+  - name: case_study_worksheet::b
+    type: PARAMETER
+  - name: Date
+    type: FILTER
+  views:
+  - view_guid: de9efdea-2cbe-45b4-aa8c-5397714acb1e
+    name: test
+    view_filters:
+    - column:
+      - Date
+      date_filter:
+        type: TODAY
+        oper: =
+      applicability:
+        level: LIVEBOARD
+    is_public: true
+    view_parameters:
+    - name: case_study_worksheet::b
+      id: 028dc081-a901-46ee-bebd-4ad5cbc92909
+      applicability:
+        level: LIVEBOARD
+    author:
+      username: shubham.sonawane
+      user_email: shubham.sonawane@thoughtspot.com
+  - view_guid: 14b58958-3482-41a7-a767-8b7ec424b23f
+    name: test2
+    view_filters:
+    - column:
+      - Date
+      date_filter:
+        type: TODAY
+        oper: =
+      applicability:
+        level: LIVEBOARD
+    is_public: true
+    view_parameters:
+    - name: case_study_worksheet::b
+      id: 028dc081-a901-46ee-bebd-4ad5cbc92909
+      applicability:
+        level: LIVEBOARD
+    author:
+      username: shubham.sonawane
+      user_email: shubham.sonawane@thoughtspot.com
+  style:
+    style_properties:
+    - name: lb_border_type
+      value: CURVED
+    - name: lb_brand_color
+      value: LBC_A
+    - name: hide_group_title
+      value: "false"
+    - name: hide_group_description
+      value: "true"
+    - name: hide_group_tile_description
+      value: "false"
+    - name: hide_tile_description
+      value: "false"
+    - name: kpi_hero_font_size
+      value: M
